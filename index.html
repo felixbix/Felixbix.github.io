@@ -10,10 +10,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0b1020">
     <meta name="description"
-        content="Felix Edinoh builds AI-powered workflow systems and backend applications with Python, FastAPI, JavaScript, REST APIs, PostgreSQL, n8n, and Gemini.">
+        content="Felix Edinoh builds AI-powered workflow systems and backend applications with Python, FastAPI, JavaScript, React, Node.js, REST APIs, PostgreSQL, Docker, n8n, and Gemini.">
     <meta property="og:title" content="Felix Edinoh | AI Automation & Backend Systems">
     <meta property="og:description"
-        content="AI-powered workflows, REST APIs, and database-backed applications built with Python, FastAPI, PostgreSQL, and n8n.">
+        content="AI-powered workflows, REST APIs, and database-backed applications built with Python, FastAPI, React, PostgreSQL, Docker, and n8n.">
     <meta property="og:type" content="website">
     <title>Felix Edinoh | AI Automation & Backend Systems</title>
     <style>
@@ -43,10 +43,8 @@
         body {
             margin: 0;
             overflow-x: hidden;
-            background:
-                radial-gradient(ellipse at 82% 0%, rgba(87, 117, 220, .17), transparent 38%),
-                radial-gradient(ellipse at 0% 46%, rgba(61, 185, 157, .085), transparent 34%),
-                var(--bg);
+            background: radial-gradient(ellipse at 82% 0%, rgba(87, 117, 220, .17), transparent 38%),
+                radial-gradient(ellipse at 0% 46%, rgba(61, 185, 157, .085), transparent 34%), var(--bg);
             color: var(--text);
             font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
         }
@@ -105,7 +103,6 @@
             top: 12px;
         }
 
-        /* Header */
         .nav {
             display: flex;
             align-items: center;
@@ -121,7 +118,8 @@
             font-size: 1.03rem;
         }
 
-        .brand span {
+        .brand span,
+        .footer-brand span {
             color: var(--accent2);
         }
 
@@ -137,7 +135,6 @@
             transition: color .2s ease;
         }
 
-        /* Hero */
         .hero {
             position: relative;
             padding: 96px 0 82px;
@@ -261,7 +258,6 @@
             box-shadow: 0 8px 26px rgba(141, 168, 255, .18);
         }
 
-        /* Profile / animated workflow motif */
         .profile-card {
             padding: 25px;
             border: 1px solid var(--line);
@@ -410,7 +406,6 @@
             font-size: .72rem;
         }
 
-        /* General sections */
         section {
             padding: 68px 0;
             border-top: 1px solid var(--line);
@@ -576,7 +571,6 @@
             background: #ef9c9c;
         }
 
-        /* Services */
         .service-grid {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -622,7 +616,6 @@
             font-size: .91rem;
         }
 
-        /* Projects */
         .project-grid {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -743,7 +736,6 @@
             gap: 11px;
         }
 
-        /* Approach and contact */
         .principles {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -817,7 +809,6 @@
             margin-top: 15px;
         }
 
-        /* Professional footer */
         footer {
             padding: 30px 0 38px;
             color: var(--muted);
@@ -836,10 +827,6 @@
             color: var(--text);
             font-weight: 850;
             letter-spacing: .05em;
-        }
-
-        .footer-brand span {
-            color: var(--accent2);
         }
 
         .footer-role {
@@ -879,7 +866,6 @@
             font-size: .78rem;
         }
 
-        /* Motion: subtle scroll reveals and ambient details */
         .reveal {
             opacity: 1;
             transform: none;
@@ -1129,7 +1115,7 @@
                 <p>AI automation builder developing backend applications with Python, FastAPI, REST APIs, and
                     PostgreSQL.</p>
                 <div class="mini-stats">
-                    <div class="stat"><strong>05</strong><small>Featured projects</small></div>
+                    <div class="stat"><strong>06</strong><small>Featured projects</small></div>
                     <div class="stat"><strong>Python + FastAPI</strong><small>Backend project stack</small></div>
                 </div>
                 <div class="flow-preview" aria-label="Illustration of a simple automation flow">
@@ -1160,10 +1146,11 @@
                             processes into clear steps, connecting APIs and data sources, and designing systems that
                             handle failures and data carefully.</p>
                         <p>Through independent portfolio projects, I have worked with n8n, Python, FastAPI, JavaScript,
-                            REST APIs, PostgreSQL/Neon, and Gemini. My work includes AI-powered lead processing and a
-                            standalone CRUD API backed by persistent PostgreSQL storage. I have implemented request
-                            validation, database operations, duplicate-processing prevention, and workflow error
-                            handling.</p>
+                            React, Node.js, Express, REST APIs, PostgreSQL/Neon, Docker, and Gemini. My work includes
+                            AI-powered lead processing, standalone REST APIs, and a Dockerized full-stack Task Board
+                            application with a React frontend, Express API, and PostgreSQL persistence. I have
+                            implemented request validation, database operations, duplicate-processing prevention,
+                            integration testing, and workflow error handling.</p>
                         <p>I’m continuing to strengthen Python, backend engineering, software testing, and data analysis
                             as I progress toward building more advanced AI applications.</p>
                     </div>
@@ -1171,13 +1158,14 @@
                         <h3>Tools used in my projects</h3>
                         <div class="chips">
                             <span class="chip">Python</span><span class="chip">FastAPI</span><span
-                                class="chip">JavaScript</span>
-                            <span class="chip">n8n</span><span class="chip">PostgreSQL</span><span
-                                class="chip">Neon</span>
-                            <span class="chip">SQLModel</span><span class="chip">Pydantic</span><span class="chip">REST
-                                APIs</span>
-                            <span class="chip">Gemini</span><span class="chip">Webhooks</span><span class="chip">Git &
-                                GitHub</span>
+                                class="chip">JavaScript</span><span class="chip">React</span>
+                            <span class="chip">Node.js</span><span class="chip">Express</span><span
+                                class="chip">n8n</span><span class="chip">PostgreSQL</span>
+                            <span class="chip">Neon</span><span class="chip">SQLModel</span><span
+                                class="chip">Pydantic</span><span class="chip">REST APIs</span>
+                            <span class="chip">Gemini</span><span class="chip">Docker</span><span class="chip">Docker
+                                Compose</span><span class="chip">GitHub Actions</span>
+                            <span class="chip">Webhooks</span><span class="chip">Git & GitHub</span>
                         </div>
                     </div>
                 </div>
@@ -1198,28 +1186,31 @@
                     <article class="skill-card reveal">
                         <h3>Automation & AI integrations</h3>
                         <p>Connecting AI models, messaging services, and business workflows.</p>
-                        <div class="chips">
-                            <span class="chip">n8n</span><span class="chip">Gemini API</span><span class="chip">LLM
-                                integrations</span><span class="chip">Telegram</span><span class="chip">Gmail</span>
-                        </div>
+                        <div class="chips"><span class="chip">n8n</span><span class="chip">Gemini API</span><span
+                                class="chip">LLM integrations</span><span class="chip">Telegram</span><span
+                                class="chip">Gmail</span></div>
                     </article>
                     <article class="skill-card reveal">
-                        <h3>Programming & backend</h3>
-                        <p>Building API endpoints, validating requests, and working with backend data.</p>
+                        <h3>Application development & backend</h3>
+                        <p>Building frontend interfaces, API endpoints, validating requests, and backend services.</p>
                         <div class="chips">
                             <span class="chip">Python</span><span class="chip">FastAPI</span><span
-                                class="chip">JavaScript</span><span class="chip">REST APIs</span><span
-                                class="chip">Pydantic</span><span class="chip">JSON</span><span
-                                class="chip">Webhooks</span>
+                                class="chip">JavaScript</span><span class="chip">Node.js</span>
+                            <span class="chip">Express</span><span class="chip">React</span><span class="chip">REST
+                                APIs</span><span class="chip">Pydantic</span>
+                            <span class="chip">JSON</span><span class="chip">Webhooks</span>
                         </div>
                     </article>
                     <article class="skill-card reveal">
-                        <h3>Databases & development tools</h3>
-                        <p>Managing persistent records and versioning project code.</p>
+                        <h3>Databases, containers & delivery</h3>
+                        <p>Managing persistent data, containerized services, and automated project delivery.</p>
                         <div class="chips">
                             <span class="chip">PostgreSQL</span><span class="chip">Neon</span><span
-                                class="chip">SQLModel</span><span class="chip">SQL</span><span
-                                class="chip">Psycopg</span><span class="chip">Git</span><span class="chip">GitHub</span>
+                                class="chip">SQLModel</span><span class="chip">SQL</span>
+                            <span class="chip">Psycopg</span><span class="chip">Docker</span><span class="chip">Docker
+                                Compose</span><span class="chip">Git</span>
+                            <span class="chip">GitHub</span><span class="chip">GitHub Actions</span><span
+                                class="chip">GHCR</span>
                         </div>
                     </article>
                 </div>
@@ -1280,11 +1271,10 @@
                 </div>
                 <div class="project-grid">
                     <article class="project reveal">
-                        <figure class="project-visual">
-                            <img src="https://images.pexels.com/photos/31782030/pexels-photo-31782030.jpeg?cs=srgb&amp;dl=pexels-eons-31782030.jpg&amp;fm=jpg"
+                        <figure class="project-visual"><img
+                                src="https://images.pexels.com/photos/31782030/pexels-photo-31782030.jpeg?cs=srgb&amp;dl=pexels-eons-31782030.jpg&amp;fm=jpg"
                                 alt="City streets and modern buildings in Accra, Ghana" width="4032" height="3024"
-                                loading="lazy" decoding="async">
-                        </figure>
+                                loading="lazy" decoding="async"></figure>
                         <div class="project-body">
                             <div class="project-top"><span class="project-code">PROJECT 01</span><span
                                     class="status">Prototype</span></div>
@@ -1302,11 +1292,10 @@
                     </article>
 
                     <article class="project reveal">
-                        <figure class="project-visual">
-                            <img src="https://images.pexels.com/photos/8312027/pexels-photo-8312027.jpeg?cs=srgb&amp;dl=pexels-jdgromov-8312027.jpg&amp;fm=jpg"
+                        <figure class="project-visual"><img
+                                src="https://images.pexels.com/photos/8312027/pexels-photo-8312027.jpeg?cs=srgb&amp;dl=pexels-jdgromov-8312027.jpg&amp;fm=jpg"
                                 alt="Contemporary interior with refined furnishings" width="6000" height="4000"
-                                loading="lazy" decoding="async">
-                        </figure>
+                                loading="lazy" decoding="async"></figure>
                         <div class="project-body">
                             <div class="project-top"><span class="project-code">PROJECT 02</span><span
                                     class="status">Prototype</span></div>
@@ -1324,11 +1313,10 @@
                     </article>
 
                     <article class="project reveal">
-                        <figure class="project-visual">
-                            <img src="https://images.pexels.com/photos/30689114/pexels-photo-30689114.jpeg?cs=srgb&amp;dl=pexels-ninthgrid-2149521550-30689114.jpg&amp;fm=jpg"
+                        <figure class="project-visual"><img
+                                src="https://images.pexels.com/photos/30689114/pexels-photo-30689114.jpeg?cs=srgb&amp;dl=pexels-ninthgrid-2149521550-30689114.jpg&amp;fm=jpg"
                                 alt="Business professionals collaborating around a laptop" width="3408" height="2272"
-                                loading="lazy" decoding="async">
-                        </figure>
+                                loading="lazy" decoding="async"></figure>
                         <div class="project-body">
                             <div class="project-top"><span class="project-code">PROJECT 03</span><span
                                     class="status">Working demo</span></div>
@@ -1400,6 +1388,42 @@
                                 rel="noopener noreferrer">View REST API on GitHub <span aria-hidden="true">↗</span></a>
                         </div>
                     </article>
+
+                    <article class="project reveal">
+                        <figure class="project-visual">
+                            <img src="./task-board-preview.png"
+                                alt="Task Board React application showing the task management dashboard" loading="lazy"
+                                decoding="async">
+                        </figure>
+                        <div class="project-body">
+                            <div class="project-top"><span class="project-code">PROJECT 06</span><span
+                                    class="status">Working demo</span></div>
+                            <h3>Task Board</h3>
+                            <p>A full-stack task-management application built with React, Node.js, Express, and
+                                PostgreSQL. It supports task creation, retrieval, updates, completion, and deletion.
+                                Docker Compose runs the local frontend, API, and database. GitHub Actions runs API
+                                integration tests and builds and publishes versioned API and frontend images to GHCR.
+                                The frontend has been tested against a Neon PostgreSQL-backed API; public deployment is
+                                not yet verified.</p>
+                            <div class="chips">
+                                <span class="chip">React</span><span class="chip">Node.js</span><span
+                                    class="chip">Express</span><span class="chip">PostgreSQL</span>
+                                <span class="chip">Neon</span><span class="chip">Docker Compose</span><span
+                                    class="chip">GitHub Actions</span><span class="chip">GHCR</span>
+                            </div>
+                            <a class="project-link" href="https://github.com/felixbix/task-board" target="_blank"
+                                rel="noopener noreferrer">View project on GitHub <span aria-hidden="true">↗</span></a>
+                            <a class="project-link" href="https://github.com/felixbix/task-board/actions"
+                                target="_blank" rel="noopener noreferrer">View CI workflows <span
+                                    aria-hidden="true">↗</span></a>
+                            <a class="project-link" href="https://github.com/users/felixbix/packages?tab=packages"
+                                target="_blank" rel="noopener noreferrer">View Docker packages <span
+                                    aria-hidden="true">↗</span></a>
+                            <a class="project-link" href="./task-board-interaction.png" target="_blank"
+                                rel="noopener noreferrer">View task interaction screenshot <span
+                                    aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -1468,10 +1492,8 @@
                 <a href="https://x.com/Felix_bix" target="_blank" rel="noopener noreferrer">X</a>
             </nav>
         </div>
-        <div class="footer-bottom">
-            <span>© <span id="year"></span> Felix Edinoh. All rights reserved.</span>
-            <span>Built around reliable systems.</span>
-        </div>
+        <div class="footer-bottom"><span>© <span id="year"></span> Felix Edinoh. All rights reserved.</span><span>Built
+                around reliable systems.</span></div>
     </footer>
 
     <script>
