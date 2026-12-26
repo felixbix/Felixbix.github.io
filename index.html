@@ -6,16 +6,21 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0b1020">
+    <meta name="author" content="Felix Edinoh">
     <meta name="description"
-        content="Felix Edinoh builds AI-powered workflow systems and backend applications with Python, FastAPI, JavaScript, React, Node.js, REST APIs, PostgreSQL, Docker, n8n, and Gemini.">
-    <meta property="og:title" content="Felix Edinoh | AI Automation & Backend Systems">
+        content="Felix Edinoh is an AI Engineer focused on AI automation, Python backend development, FastAPI, REST APIs, PostgreSQL, Docker, and practical AI integrations.">
+
+    <meta property="og:title" content="Felix Edinoh | AI Engineer & Backend Developer">
     <meta property="og:description"
-        content="AI-powered workflows, REST APIs, and database-backed applications built with Python, FastAPI, React, PostgreSQL, Docker, and n8n.">
+        content="Explore AI automation workflows, Python REST APIs, and database-backed applications built with FastAPI, PostgreSQL, Docker, n8n, and Gemini.">
     <meta property="og:type" content="website">
-    <title>Felix Edinoh | AI Automation & Backend Systems</title>
+
+    <title>Felix Edinoh | AI Engineer & Backend Developer</title>
+
     <style>
         :root {
             --bg: #0b1020;
@@ -43,8 +48,10 @@
         body {
             margin: 0;
             overflow-x: hidden;
-            background: radial-gradient(ellipse at 82% 0%, rgba(87, 117, 220, .17), transparent 38%),
-                radial-gradient(ellipse at 0% 46%, rgba(61, 185, 157, .085), transparent 34%), var(--bg);
+            background:
+                radial-gradient(ellipse at 82% 0%, rgba(87, 117, 220, .17), transparent 38%),
+                radial-gradient(ellipse at 0% 46%, rgba(61, 185, 157, .085), transparent 34%),
+                var(--bg);
             color: var(--text);
             font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
         }
@@ -454,12 +461,21 @@
         }
 
         .chip {
+            display: inline-flex;
+            align-items: center;
             padding: 7px 11px;
             border: 1px solid var(--line);
             border-radius: 99px;
             color: #cbd5eb;
             font-size: .82rem;
             background: rgba(255, 255, 255, .025);
+            transition: border-color .2s ease, background .2s ease, color .2s ease;
+        }
+
+        a.chip:hover {
+            border-color: rgba(126, 224, 195, .45);
+            background: rgba(126, 224, 195, .06);
+            color: var(--accent2);
         }
 
         .skill-grid {
@@ -500,7 +516,9 @@
             display: grid;
             place-items: center;
             padding: 18px;
-            background: radial-gradient(ellipse at 20% 0%, rgba(141, 168, 255, .22), transparent 55%), linear-gradient(145deg, #101a30, #0b1020);
+            background:
+                radial-gradient(ellipse at 20% 0%, rgba(141, 168, 255, .22), transparent 55%),
+                linear-gradient(145deg, #101a30, #0b1020);
         }
 
         .api-screen {
@@ -569,6 +587,32 @@
 
         .api-endpoint .delete {
             background: #ef9c9c;
+        }
+
+        /* Real CENDARA API Swagger screenshot */
+        .cendara-api-visual {
+            background: #fff;
+        }
+
+        .cendara-api-visual>a {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        .cendara-api-visual img {
+            object-fit: contain;
+            padding: 8px;
+            background: #fff;
+        }
+
+        .cendara-api-visual::after {
+            display: none;
+        }
+
+        .project:hover .cendara-api-visual img {
+            transform: none;
+            filter: none;
         }
 
         .service-grid {
@@ -1072,9 +1116,11 @@
 
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
+
     <header class="wrap">
         <nav class="nav" aria-label="Main navigation">
             <a class="brand" href="#home">FELIX<span>.</span></a>
+
             <div class="nav-links">
                 <a href="#about">About</a>
                 <a href="#skills">Skills</a>
@@ -1089,14 +1135,22 @@
     <main id="main">
         <section class="hero wrap" id="home" style="border-top:0">
             <div class="hero-copy">
-                <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>AI Automation Builder · Backend
-                    & AI Systems</div>
+                <div class="eyebrow">
+                    <span class="eyebrow-dot" aria-hidden="true"></span>
+                    AI Engineer · AI Automation & Backend Developer
+                </div>
+
                 <h1>Turning complex work into <span>reliable systems.</span></h1>
-                <p class="lead">I build AI-powered workflow systems and backend applications that connect AI models,
-                    APIs, databases, and business tools. My focus is reliable data processing, request validation,
-                    practical integrations, and systems that solve real operational problems.</p>
+
+                <p class="lead">
+                    I build AI-powered workflow systems and backend applications that connect AI models,
+                    APIs, databases, and business tools. My focus is reliable data processing, request
+                    validation, practical integrations, and systems that solve real operational problems.
+                </p>
+
                 <div class="offer">
                     <span class="offer-label">What I build</span>
+
                     <div class="offer-items" aria-label="Automation services">
                         <span class="offer-item">AI workflow systems</span>
                         <span class="offer-item">Python REST APIs</span>
@@ -1104,29 +1158,51 @@
                         <span class="offer-item">API & AI integrations</span>
                     </div>
                 </div>
+
                 <div class="actions">
                     <a class="btn primary" href="#projects">Explore my work</a>
                     <a class="btn" href="#contact">Discuss a project</a>
                 </div>
             </div>
+
             <aside class="profile-card" aria-label="Professional summary">
                 <div class="profile-mark" aria-hidden="true">FE</div>
+
                 <h2>Felix Edinoh</h2>
-                <p>AI automation builder developing backend applications with Python, FastAPI, REST APIs, and
-                    PostgreSQL.</p>
+
+                <p>
+                    AI Engineer focused on practical AI integrations, workflow automation,
+                    Python APIs, and database-backed applications.
+                </p>
+
                 <div class="mini-stats">
-                    <div class="stat"><strong>06</strong><small>Featured projects</small></div>
-                    <div class="stat"><strong>Python + FastAPI</strong><small>Backend project stack</small></div>
+                    <div class="stat">
+                        <strong>06</strong>
+                        <small>Featured projects</small>
+                    </div>
+
+                    <div class="stat">
+                        <strong>Python + FastAPI</strong>
+                        <small>Backend project stack</small>
+                    </div>
                 </div>
+
                 <div class="flow-preview" aria-label="Illustration of a simple automation flow">
-                    <div class="flow-caption"><span>Workflow thinking</span><strong>Illustrative flow</strong></div>
+                    <div class="flow-caption">
+                        <span>Workflow thinking</span>
+                        <strong>Illustrative flow</strong>
+                    </div>
+
                     <div class="flow-steps">
                         <span class="flow-step"><b>01</b>Capture</span>
                         <span class="flow-step"><b>02</b>Validate</span>
                         <span class="flow-step"><b>03</b>Route</span>
                         <span class="flow-line" aria-hidden="true"></span>
                     </div>
-                    <p class="flow-note">A simple view of how I approach business automation.</p>
+
+                    <p class="flow-note">
+                        A simple view of how I approach business automation.
+                    </p>
                 </div>
             </aside>
         </section>
@@ -1136,36 +1212,61 @@
                 <div class="section-head">
                     <div>
                         <div class="eyebrow">A little about me</div>
-                        <h2 class="section-title">Engineering mindset. Automation focus.</h2>
+                        <h2 class="section-title">Engineering mindset. AI & backend focus.</h2>
                     </div>
                 </div>
+
                 <div class="about-grid">
                     <div class="about-copy">
-                        <p>I’m Felix, a Chemical Engineering graduate building my career in AI engineering and software
-                            development, with a practical foundation in AI automation. I enjoy breaking complex
-                            processes into clear steps, connecting APIs and data sources, and designing systems that
-                            handle failures and data carefully.</p>
-                        <p>Through independent portfolio projects, I have worked with n8n, Python, FastAPI, JavaScript,
-                            React, Node.js, Express, REST APIs, PostgreSQL/Neon, Docker, and Gemini. My work includes
-                            AI-powered lead processing, standalone REST APIs, and a Dockerized full-stack Task Board
-                            application with a React frontend, Express API, and PostgreSQL persistence. I have
-                            implemented request validation, database operations, duplicate-processing prevention,
-                            integration testing, and workflow error handling.</p>
-                        <p>I’m continuing to strengthen Python, backend engineering, software testing, and data analysis
-                            as I progress toward building more advanced AI applications.</p>
+                        <p>
+                            I’m Felix, a Chemical Engineering graduate focused on building AI-powered
+                            workflows, backend APIs, and database-backed applications. I enjoy breaking
+                            complex processes into clear steps, connecting APIs and data sources, and
+                            designing systems that handle failures and data carefully.
+                        </p>
+
+                        <p>
+                            Through independent portfolio projects, I have worked with n8n, Python,
+                            FastAPI, JavaScript, React, Node.js, Express, REST APIs, PostgreSQL/Neon,
+                            Docker, and Gemini. My work includes AI-powered lead processing, standalone
+                            REST APIs, and a Dockerized full-stack Task Board application with a React
+                            frontend, Express API, and PostgreSQL persistence. I have implemented
+                            request validation, database operations, duplicate-processing prevention,
+                            automated tests, and workflow error handling.
+                        </p>
+
+                        <p>
+                            I continue to deepen my engineering skills through practical work in
+                            backend development, API design, software testing, data analysis,
+                            and responsible AI application development.
+                        </p>
                     </div>
+
                     <div>
-                        <h3>Tools used in my projects</h3>
+                        <h3>Technologies used in my projects</h3>
+
                         <div class="chips">
-                            <span class="chip">Python</span><span class="chip">FastAPI</span><span
-                                class="chip">JavaScript</span><span class="chip">React</span>
-                            <span class="chip">Node.js</span><span class="chip">Express</span><span
-                                class="chip">n8n</span><span class="chip">PostgreSQL</span>
-                            <span class="chip">Neon</span><span class="chip">SQLModel</span><span
-                                class="chip">Pydantic</span><span class="chip">REST APIs</span>
-                            <span class="chip">Gemini</span><span class="chip">Docker</span><span class="chip">Docker
-                                Compose</span><span class="chip">GitHub Actions</span>
-                            <span class="chip">Webhooks</span><span class="chip">Git & GitHub</span>
+                            <span class="chip">Python</span>
+                            <span class="chip">FastAPI</span>
+                            <span class="chip">JavaScript</span>
+                            <span class="chip">React</span>
+                            <span class="chip">Node.js</span>
+                            <span class="chip">Express</span>
+                            <span class="chip">n8n</span>
+                            <span class="chip">PostgreSQL</span>
+                            <span class="chip">Neon</span>
+                            <span class="chip">SQLModel</span>
+                            <span class="chip">Pydantic</span>
+                            <span class="chip">REST APIs</span>
+                            <span class="chip">Gemini</span>
+                            <span class="chip">Docker</span>
+                            <span class="chip">Docker Compose</span>
+                            <span class="chip">GitHub Actions</span>
+                            <span class="chip">Webhooks</span>
+                            <span class="chip">Git & GitHub</span>
+                            <span class="chip">pytest</span>
+                            <span class="chip">Jest</span>
+                            <span class="chip">Supertest</span>
                         </div>
                     </div>
                 </div>
@@ -1177,45 +1278,82 @@
                 <div class="section-head reveal">
                     <div>
                         <div class="eyebrow">Technology stack</div>
-                        <h2 class="section-title">Skills I’m building with.</h2>
+                        <h2 class="section-title">Technologies I work with.</h2>
                     </div>
-                    <p class="section-intro">A practical view of the technologies I have used in portfolio projects,
-                        alongside areas I am actively developing.</p>
+
+                    <p class="section-intro">
+                        A practical view of the technologies I have applied in portfolio projects,
+                        alongside areas I am actively developing.
+                    </p>
                 </div>
+
                 <div class="skill-grid">
                     <article class="skill-card reveal">
                         <h3>Automation & AI integrations</h3>
-                        <p>Connecting AI models, messaging services, and business workflows.</p>
-                        <div class="chips"><span class="chip">n8n</span><span class="chip">Gemini API</span><span
-                                class="chip">LLM integrations</span><span class="chip">Telegram</span><span
-                                class="chip">Gmail</span></div>
-                    </article>
-                    <article class="skill-card reveal">
-                        <h3>Application development & backend</h3>
-                        <p>Building frontend interfaces, API endpoints, validating requests, and backend services.</p>
+                        <p>
+                            Connecting AI models, messaging services, and business workflows.
+                        </p>
+
                         <div class="chips">
-                            <span class="chip">Python</span><span class="chip">FastAPI</span><span
-                                class="chip">JavaScript</span><span class="chip">Node.js</span>
-                            <span class="chip">Express</span><span class="chip">React</span><span class="chip">REST
-                                APIs</span><span class="chip">Pydantic</span>
-                            <span class="chip">JSON</span><span class="chip">Webhooks</span>
+                            <span class="chip">n8n</span>
+                            <span class="chip">Gemini API</span>
+                            <span class="chip">LLM integrations</span>
+                            <span class="chip">Telegram</span>
+                            <span class="chip">Gmail</span>
                         </div>
                     </article>
+
+                    <article class="skill-card reveal">
+                        <h3>Application development & backend</h3>
+                        <p>
+                            Building frontend interfaces, API endpoints, validating requests,
+                            and backend services.
+                        </p>
+
+                        <div class="chips">
+                            <span class="chip">Python</span>
+                            <span class="chip">FastAPI</span>
+                            <span class="chip">JavaScript</span>
+                            <span class="chip">Node.js</span>
+                            <span class="chip">Express</span>
+                            <span class="chip">React</span>
+                            <span class="chip">REST APIs</span>
+                            <span class="chip">Pydantic</span>
+                            <span class="chip">JSON</span>
+                            <span class="chip">Webhooks</span>
+                            <span class="chip">pytest</span>
+                            <span class="chip">Jest</span>
+                        </div>
+                    </article>
+
                     <article class="skill-card reveal">
                         <h3>Databases, containers & delivery</h3>
-                        <p>Managing persistent data, containerized services, and automated project delivery.</p>
+                        <p>
+                            Managing persistent data, containerized services, and automated
+                            project delivery.
+                        </p>
+
                         <div class="chips">
-                            <span class="chip">PostgreSQL</span><span class="chip">Neon</span><span
-                                class="chip">SQLModel</span><span class="chip">SQL</span>
-                            <span class="chip">Psycopg</span><span class="chip">Docker</span><span class="chip">Docker
-                                Compose</span><span class="chip">Git</span>
-                            <span class="chip">GitHub</span><span class="chip">GitHub Actions</span><span
-                                class="chip">GHCR</span>
+                            <span class="chip">PostgreSQL</span>
+                            <span class="chip">Neon</span>
+                            <span class="chip">SQLModel</span>
+                            <span class="chip">SQL</span>
+                            <span class="chip">Psycopg</span>
+                            <span class="chip">Docker</span>
+                            <span class="chip">Docker Compose</span>
+                            <span class="chip">Git</span>
+                            <span class="chip">GitHub</span>
+                            <span class="chip">GitHub Actions</span>
+                            <span class="chip">GHCR</span>
                         </div>
                     </article>
                 </div>
-                <p class="skill-note"><strong>Currently developing:</strong> Python OOP, automated testing, Pandas,
-                    NumPy, API authentication, pagination, deployment, and machine-learning fundamentals.</p>
+
+                <p class="skill-note">
+                    <strong>Current learning focus:</strong>
+                    Python OOP, data analysis with Pandas and NumPy, API authentication,
+                    cloud deployment, and machine-learning fundamentals.
+                </p>
             </div>
         </section>
 
@@ -1226,33 +1364,49 @@
                         <div class="eyebrow">What I build</div>
                         <h2 class="section-title">Practical systems from workflow to API.</h2>
                     </div>
-                    <p class="section-intro">I work across workflow automation, AI integrations, and backend APIs, with
-                        an emphasis on clear requirements, validated data, and dependable system behavior.</p>
+
+                    <p class="section-intro">
+                        I work across workflow automation, AI integrations, and backend APIs,
+                        with an emphasis on clear requirements, validated data, and dependable
+                        system behavior.
+                    </p>
                 </div>
+
                 <div class="service-grid">
                     <article class="service reveal">
                         <div class="service-icon" aria-hidden="true">↗</div>
                         <h3>Lead intake & qualification</h3>
-                        <p>Capture enquiries, validate key details, apply business rules, and route promising leads to
-                            the right person.</p>
+                        <p>
+                            Capture enquiries, validate key details, apply business rules,
+                            and route promising leads to the right person.
+                        </p>
                     </article>
+
                     <article class="service reveal">
                         <div class="service-icon" aria-hidden="true">✳</div>
                         <h3>AI-assisted assistants</h3>
-                        <p>Build Telegram-based assistants that handle structured requests, answer supported questions,
-                            and escalate when human input is needed.</p>
+                        <p>
+                            Build Telegram-based assistants that handle structured requests,
+                            answer supported questions, and escalate when human input is needed.
+                        </p>
                     </article>
+
                     <article class="service reveal">
                         <div class="service-icon" aria-hidden="true">⤢</div>
                         <h3>API & workflow integration</h3>
-                        <p>Connect forms, databases, APIs, and business tools so information moves between systems with
-                            validation and useful error handling.</p>
+                        <p>
+                            Connect forms, databases, APIs, and business tools so information
+                            moves between systems with validation and useful error handling.
+                        </p>
                     </article>
+
                     <article class="service reveal">
                         <div class="service-icon" aria-hidden="true">⌘</div>
                         <h3>Backend APIs & data systems</h3>
-                        <p>Build REST API foundations with Python and FastAPI, validate incoming data, and persist
-                            records in PostgreSQL databases.</p>
+                        <p>
+                            Build REST API foundations with Python and FastAPI, validate
+                            incoming data, and persist records in PostgreSQL databases.
+                        </p>
                     </article>
                 </div>
             </div>
@@ -1263,167 +1417,314 @@
                 <div class="section-head reveal">
                     <div>
                         <div class="eyebrow">Selected work</div>
-                        <h2 class="section-title">Systems I’m building</h2>
+                        <h2 class="section-title">Engineering projects</h2>
                     </div>
-                    <p class="section-intro">A practical portfolio of workflow and backend projects, with clear notes on
-                        what is working, what is a prototype, and what still needs validation. Explore the architecture,
-                        implementation details, and available test evidence.</p>
+
+                    <p class="section-intro">
+                        Independent portfolio projects demonstrating workflow automation,
+                        backend development, database integration, and software testing.
+                        Each project includes notes on its current scope and limitations.
+                    </p>
                 </div>
+
                 <div class="project-grid">
+
+                    <!-- PROJECT 01: ATLAS -->
                     <article class="project reveal">
-                        <figure class="project-visual"><img
-                                src="https://images.pexels.com/photos/31782030/pexels-photo-31782030.jpeg?cs=srgb&amp;dl=pexels-eons-31782030.jpg&amp;fm=jpg"
+                        <figure class="project-visual">
+                            <img src="https://images.pexels.com/photos/31782030/pexels-photo-31782030.jpeg?cs=srgb&amp;dl=pexels-eons-31782030.jpg&amp;fm=jpg"
                                 alt="City streets and modern buildings in Accra, Ghana" width="4032" height="3024"
-                                loading="lazy" decoding="async"></figure>
+                                loading="lazy" decoding="async">
+                        </figure>
+
                         <div class="project-body">
-                            <div class="project-top"><span class="project-code">PROJECT 01</span><span
-                                    class="status">Prototype</span></div>
+                            <div class="project-top">
+                                <span class="project-code">PROJECT 01</span>
+                                <span class="status">Prototype</span>
+                            </div>
+
                             <h3>ATLAS</h3>
-                            <p>A travel-planning prototype that turns natural-language requests into structured trip
-                                requirements and itinerary drafts, while preserving trip context. It does not make
-                                travel bookings.</p>
-                            <div class="chips"><span class="chip">n8n</span><span class="chip">Gemini</span><span
-                                    class="chip">Telegram</span><span class="chip">Trip context</span></div>
+
+                            <p>
+                                A travel-planning prototype that turns natural-language requests
+                                into structured trip requirements and itinerary drafts, while
+                                preserving trip context. It does not make travel bookings.
+                            </p>
+
+                            <div class="chips">
+                                <span class="chip">n8n</span>
+                                <span class="chip">Gemini</span>
+                                <span class="chip">Telegram</span>
+                                <span class="chip">Trip context</span>
+                            </div>
+
                             <a class="project-link"
                                 href="https://github.com/felixbix/ai-automation-portfolio/blob/main/projects/atlas/README.md"
-                                target="_blank" rel="noopener noreferrer">Read ATLAS case study <span
-                                    aria-hidden="true">↗</span></a>
+                                target="_blank" rel="noopener noreferrer">
+                                Read ATLAS case study <span aria-hidden="true">↗</span>
+                            </a>
                         </div>
                     </article>
 
+                    <!-- PROJECT 02: VELORA -->
                     <article class="project reveal">
-                        <figure class="project-visual"><img
-                                src="https://images.pexels.com/photos/8312027/pexels-photo-8312027.jpeg?cs=srgb&amp;dl=pexels-jdgromov-8312027.jpg&amp;fm=jpg"
+                        <figure class="project-visual">
+                            <img src="https://images.pexels.com/photos/8312027/pexels-photo-8312027.jpeg?cs=srgb&amp;dl=pexels-jdgromov-8312027.jpg&amp;fm=jpg"
                                 alt="Contemporary interior with refined furnishings" width="6000" height="4000"
-                                loading="lazy" decoding="async"></figure>
+                                loading="lazy" decoding="async">
+                        </figure>
+
                         <div class="project-body">
-                            <div class="project-top"><span class="project-code">PROJECT 02</span><span
-                                    class="status">Prototype</span></div>
+                            <div class="project-top">
+                                <span class="project-code">PROJECT 02</span>
+                                <span class="status">Prototype</span>
+                            </div>
+
                             <h3>VELORA</h3>
-                            <p>A hotel guest-operations prototype for a fictional Dubai property. PostgreSQL holds room
-                                and rate facts while n8n coordinates guest conversations. It provides availability and
-                                estimated-price information; it does not create reservations or take payments.</p>
-                            <div class="chips"><span class="chip">n8n</span><span class="chip">PostgreSQL</span><span
-                                    class="chip">Telegram</span><span class="chip">Hotel operations</span></div>
+
+                            <p>
+                                A hotel guest-operations prototype for a fictional Dubai property.
+                                PostgreSQL holds room and rate facts while n8n coordinates guest
+                                conversations. It provides availability and estimated-price
+                                information; it does not create reservations or take payments.
+                            </p>
+
+                            <div class="chips">
+                                <span class="chip">n8n</span>
+                                <span class="chip">PostgreSQL</span>
+                                <span class="chip">Telegram</span>
+                                <span class="chip">Hotel operations</span>
+                            </div>
+
                             <a class="project-link"
                                 href="https://github.com/felixbix/ai-automation-portfolio/blob/main/projects/velora/README.md"
-                                target="_blank" rel="noopener noreferrer">Read VELORA case study <span
-                                    aria-hidden="true">↗</span></a>
+                                target="_blank" rel="noopener noreferrer">
+                                Read VELORA case study <span aria-hidden="true">↗</span>
+                            </a>
                         </div>
                     </article>
 
+                    <!-- PROJECT 03: CENDARA AUTOMATION -->
                     <article class="project reveal">
-                        <figure class="project-visual"><img
-                                src="https://images.pexels.com/photos/30689114/pexels-photo-30689114.jpeg?cs=srgb&amp;dl=pexels-ninthgrid-2149521550-30689114.jpg&amp;fm=jpg"
+                        <figure class="project-visual">
+                            <img src="https://images.pexels.com/photos/30689114/pexels-photo-30689114.jpeg?cs=srgb&amp;dl=pexels-ninthgrid-2149521550-30689114.jpg&amp;fm=jpg"
                                 alt="Business professionals collaborating around a laptop" width="3408" height="2272"
-                                loading="lazy" decoding="async"></figure>
+                                loading="lazy" decoding="async">
+                        </figure>
+
                         <div class="project-body">
-                            <div class="project-top"><span class="project-code">PROJECT 03</span><span
-                                    class="status">Working demo</span></div>
+                            <div class="project-top">
+                                <span class="project-code">PROJECT 03</span>
+                                <span class="status">Working demo</span>
+                            </div>
+
                             <h3>CENDARA</h3>
-                            <p>A configurable lead-intelligence demo for service businesses. It validates Telegram
-                                events, prevents duplicate processing, extracts enquiry details, applies
-                                organization-configured qualification rules, and routes urgent alerts with retry
-                                monitoring.</p>
-                            <div class="chips"><span class="chip">n8n</span><span class="chip">PostgreSQL</span><span
-                                    class="chip">JavaScript</span><span class="chip">Reliability</span></div>
+
+                            <p>
+                                A configurable lead-intelligence demo for service businesses.
+                                It validates Telegram events, prevents duplicate processing,
+                                extracts enquiry details, applies organization-configured
+                                qualification rules, and routes urgent alerts with retry monitoring.
+                            </p>
+
+                            <div class="chips">
+                                <span class="chip">n8n</span>
+                                <span class="chip">PostgreSQL</span>
+                                <span class="chip">JavaScript</span>
+                                <span class="chip">Reliability</span>
+                            </div>
+
                             <a class="project-link"
                                 href="https://github.com/felixbix/ai-automation-portfolio/blob/main/projects/cendara/README.md"
-                                target="_blank" rel="noopener noreferrer">Read CENDARA case study <span
-                                    aria-hidden="true">↗</span></a>
+                                target="_blank" rel="noopener noreferrer">
+                                Read CENDARA case study <span aria-hidden="true">↗</span>
+                            </a>
                         </div>
                     </article>
 
+                    <!-- PROJECT 04: AI INVOICE EXTRACTOR -->
                     <article class="project reveal">
                         <figure class="project-visual api-project-visual"
                             aria-label="Illustration of AI invoice document processing">
                             <div class="api-screen">
-                                <div class="api-screen-top"><span class="api-dot" aria-hidden="true"></span><span>AI
-                                        Invoice Data Extractor</span></div>
-                                <div class="api-endpoint"><b class="post">INPUT</b><code>Invoice document</code></div>
-                                <div class="api-endpoint"><b class="get">AI</b><code>Field extraction</code></div>
-                                <div class="api-endpoint"><b class="patch">JSON</b><code>Structured data</code></div>
-                                <div class="api-endpoint"><b class="delete">CHECK</b><code>Review output</code></div>
+                                <div class="api-screen-top">
+                                    <span class="api-dot" aria-hidden="true"></span>
+                                    <span>AI Invoice Data Extractor</span>
+                                </div>
+
+                                <div class="api-endpoint">
+                                    <b class="post">INPUT</b>
+                                    <code>Invoice document</code>
+                                </div>
+
+                                <div class="api-endpoint">
+                                    <b class="get">AI</b>
+                                    <code>Field extraction</code>
+                                </div>
+
+                                <div class="api-endpoint">
+                                    <b class="patch">JSON</b>
+                                    <code>Structured data</code>
+                                </div>
+
+                                <div class="api-endpoint">
+                                    <b class="delete">CHECK</b>
+                                    <code>Review output</code>
+                                </div>
                             </div>
                         </figure>
+
                         <div class="project-body">
-                            <div class="project-top"><span class="project-code">PROJECT 04</span><span
-                                    class="status">Capstone project</span></div>
+                            <div class="project-top">
+                                <span class="project-code">PROJECT 04</span>
+                                <span class="status">Capstone project</span>
+                            </div>
+
                             <h3>AI Invoice Data Extractor</h3>
-                            <p>An AI-assisted invoice-processing workflow built as a capstone project. It extracts
-                                relevant information from invoice documents and structures the results for downstream
-                                processing, with a focus on reducing repetitive manual data entry.</p>
-                            <div class="chips"><span class="chip">AI integration</span><span class="chip">Document
-                                    processing</span><span class="chip">Structured data</span><span
-                                    class="chip">n8n</span></div>
-                            <span class="project-link"
-                                aria-label="Project case study details available on request">Project details available
-                                on request</span>
-                        </div>
-                    </article>
 
-                    <article class="project reveal">
-                        <figure class="project-visual api-project-visual"
-                            aria-label="Illustration of CENDARA Leads REST API endpoints">
-                            <div class="api-screen">
-                                <div class="api-screen-top"><span class="api-dot"
-                                        aria-hidden="true"></span><span>FastAPI · CENDARA Leads API</span></div>
-                                <div class="api-endpoint"><b class="post">POST</b><code>/leads</code></div>
-                                <div class="api-endpoint"><b class="get">GET</b><code>/leads/{id}</code></div>
-                                <div class="api-endpoint"><b class="patch">PATCH</b><code>/leads/{id}</code></div>
-                                <div class="api-endpoint"><b class="delete">DELETE</b><code>/leads/{id}</code></div>
+                            <p>
+                                An AI-assisted invoice-processing workflow built as a capstone
+                                project. It extracts relevant information from invoice documents
+                                and structures the results for downstream processing, with a focus
+                                on reducing repetitive manual data entry.
+                            </p>
+
+                            <div class="chips">
+                                <span class="chip">AI integration</span>
+                                <span class="chip">Document processing</span>
+                                <span class="chip">Structured data</span>
+                                <span class="chip">n8n</span>
                             </div>
-                        </figure>
-                        <div class="project-body">
-                            <div class="project-top"><span class="project-code">PROJECT 05</span><span
-                                    class="status">Working local demo</span></div>
-                            <h3>CENDARA Leads REST API</h3>
-                            <p>A standalone Python backend API for creating, retrieving, updating, and deleting leads.
-                                Built with FastAPI, SQLModel, and Neon PostgreSQL, with request validation and
-                                persistent database storage. Tested locally through Swagger UI; not yet deployed.</p>
-                            <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span
-                                    class="chip">PostgreSQL</span><span class="chip">SQLModel</span><span
-                                    class="chip">Pydantic</span></div>
-                            <a class="project-link" href="https://github.com/felixbix/cendara-leads-api" target="_blank"
-                                rel="noopener noreferrer">View REST API on GitHub <span aria-hidden="true">↗</span></a>
+
+                            <span class="project-link" aria-label="Project case study details available on request">
+                                Project details available on request
+                            </span>
                         </div>
                     </article>
 
+                    <!-- PROJECT 05: CENDARA LEADS REST API -->
+                    <article class="project reveal">
+                        <figure class="project-visual cendara-api-visual"
+                            aria-label="CENDARA Leads REST API Swagger UI screenshot">
+                            <a href="./assets/cendara-api/cendara-api-swagger.png" target="_blank"
+                                rel="noopener noreferrer">
+                                <img src="./assets/cendara-api/cendara-api-swagger.png"
+                                    alt="CENDARA Leads REST API Swagger UI showing documented API endpoints"
+                                    loading="lazy" decoding="async">
+                            </a>
+                        </figure>
+
+                        <div class="project-body">
+                            <div class="project-top">
+                                <span class="project-code">PROJECT 05</span>
+                                <span class="status">Local demo · CI passing</span>
+                            </div>
+
+                            <h3>CENDARA Leads REST API</h3>
+
+                            <p>
+                                A standalone Python REST API for creating, retrieving, updating,
+                                and deleting leads. Built with FastAPI, SQLModel, and Neon
+                                PostgreSQL, with request validation, offset/limit pagination,
+                                and persistent database storage. Includes 14 automated tests
+                                and a passing GitHub Actions CI workflow. Tested locally through
+                                Swagger UI; not yet deployed.
+                            </p>
+
+                            <div class="chips">
+                                <span class="chip">Python</span>
+                                <span class="chip">FastAPI</span>
+                                <span class="chip">PostgreSQL</span>
+                                <span class="chip">SQLModel</span>
+                                <span class="chip">Pydantic</span>
+
+                                <a class="chip" href="./assets/cendara-api/cendara-api-create.png" target="_blank"
+                                    rel="noopener noreferrer">
+                                    Create response
+                                </a>
+
+                                <a class="chip" href="./assets/cendara-api/cendara-api-patch-response.png"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Update response
+                                </a>
+
+                                <a class="chip" href="./assets/cendara-api/cendara-api-validation.png" target="_blank"
+                                    rel="noopener noreferrer">
+                                    Validation evidence
+                                </a>
+                            </div>
+
+                            <a class="project-link" href="https://github.com/felixbix/cendara-leads-api" target="_blank"
+                                rel="noopener noreferrer">
+                                View REST API on GitHub <span aria-hidden="true">↗</span>
+                            </a>
+
+                            <a class="project-link" href="https://github.com/felixbix/cendara-leads-api/actions"
+                                target="_blank" rel="noopener noreferrer">
+                                View passing CI workflows <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- PROJECT 06: TASK BOARD -->
                     <article class="project reveal">
                         <figure class="project-visual">
                             <img src="./task-board-preview.png"
                                 alt="Task Board React application showing the task management dashboard" loading="lazy"
                                 decoding="async">
                         </figure>
+
                         <div class="project-body">
-                            <div class="project-top"><span class="project-code">PROJECT 06</span><span
-                                    class="status">Working demo</span></div>
-                            <h3>Task Board</h3>
-                            <p>A full-stack task-management application built with React, Node.js, Express, and
-                                PostgreSQL. It supports task creation, retrieval, updates, completion, and deletion.
-                                Docker Compose runs the local frontend, API, and database. GitHub Actions runs API
-                                integration tests and builds and publishes versioned API and frontend images to GHCR.
-                                The frontend has been tested against a Neon PostgreSQL-backed API; public deployment is
-                                not yet verified.</p>
-                            <div class="chips">
-                                <span class="chip">React</span><span class="chip">Node.js</span><span
-                                    class="chip">Express</span><span class="chip">PostgreSQL</span>
-                                <span class="chip">Neon</span><span class="chip">Docker Compose</span><span
-                                    class="chip">GitHub Actions</span><span class="chip">GHCR</span>
+                            <div class="project-top">
+                                <span class="project-code">PROJECT 06</span>
+                                <span class="status">Working demo</span>
                             </div>
+
+                            <h3>Task Board</h3>
+
+                            <p>
+                                A full-stack task-management application built with React, Node.js,
+                                Express, and PostgreSQL. It supports task creation, retrieval,
+                                updates, completion, and deletion. Docker Compose runs the local
+                                frontend, API, and database. GitHub Actions runs API integration
+                                tests and builds and publishes versioned API and frontend images
+                                to GHCR. The frontend has been tested against a Neon PostgreSQL-backed
+                                API; public deployment is not yet verified.
+                            </p>
+
+                            <div class="chips">
+                                <span class="chip">React</span>
+                                <span class="chip">Node.js</span>
+                                <span class="chip">Express</span>
+                                <span class="chip">PostgreSQL</span>
+                                <span class="chip">Neon</span>
+                                <span class="chip">Docker Compose</span>
+                                <span class="chip">GitHub Actions</span>
+                                <span class="chip">GHCR</span>
+                            </div>
+
                             <a class="project-link" href="https://github.com/felixbix/task-board" target="_blank"
-                                rel="noopener noreferrer">View project on GitHub <span aria-hidden="true">↗</span></a>
+                                rel="noopener noreferrer">
+                                View project on GitHub <span aria-hidden="true">↗</span>
+                            </a>
+
                             <a class="project-link" href="https://github.com/felixbix/task-board/actions"
-                                target="_blank" rel="noopener noreferrer">View CI workflows <span
-                                    aria-hidden="true">↗</span></a>
+                                target="_blank" rel="noopener noreferrer">
+                                View CI workflows <span aria-hidden="true">↗</span>
+                            </a>
+
                             <a class="project-link" href="https://github.com/users/felixbix/packages?tab=packages"
-                                target="_blank" rel="noopener noreferrer">View Docker packages <span
-                                    aria-hidden="true">↗</span></a>
+                                target="_blank" rel="noopener noreferrer">
+                                View Docker packages <span aria-hidden="true">↗</span>
+                            </a>
+
                             <a class="project-link" href="./task-board-interaction.png" target="_blank"
-                                rel="noopener noreferrer">View task interaction screenshot <span
-                                    aria-hidden="true">↗</span></a>
+                                rel="noopener noreferrer">
+                                View task interaction screenshot <span aria-hidden="true">↗</span>
+                            </a>
                         </div>
                     </article>
+
                 </div>
             </div>
         </section>
@@ -1436,21 +1737,31 @@
                         <h2 class="section-title">Beyond making a workflow run.</h2>
                     </div>
                 </div>
+
                 <div class="principles">
                     <article class="principle reveal">
                         <h3>Understand the process</h3>
-                        <p>Start with the real business problem, users, constraints, data requirements, and expected
-                            outcome.</p>
+                        <p>
+                            Start with the real business problem, users, constraints,
+                            data requirements, and expected outcome.
+                        </p>
                     </article>
+
                     <article class="principle reveal">
                         <h3>Design for reliability</h3>
-                        <p>Use request validation, database-backed persistence, duplicate-event safeguards, and clear
-                            failure responses where appropriate.</p>
+                        <p>
+                            Use request validation, database-backed persistence,
+                            duplicate-event safeguards, and clear failure responses
+                            where appropriate.
+                        </p>
                     </article>
+
                     <article class="principle reveal">
                         <h3>Test and communicate</h3>
-                        <p>Verify API behavior, check database persistence, document decisions, and state prototype
-                            limitations clearly.</p>
+                        <p>
+                            Verify API behavior, check database persistence, document
+                            decisions, and state prototype limitations clearly.
+                        </p>
                     </article>
                 </div>
             </div>
@@ -1460,20 +1771,39 @@
             <div class="wrap reveal">
                 <div class="contact">
                     <div class="eyebrow">Let’s connect</div>
+
                     <h2>Have a process worth improving?</h2>
-                    <p>I’m open to remote opportunities in AI automation, AI implementation, and junior backend or
-                        software engineering. I’m interested in practical teams building useful AI-powered products and
-                        reliable business systems.</p>
+
+                    <p>
+                        I’m open to remote opportunities in AI automation, AI implementation,
+                        and junior backend or software engineering. I’m interested in practical
+                        teams building useful AI-powered products and reliable business systems.
+                    </p>
+
                     <div class="actions">
-                        <a class="btn primary" href="mailto:eddymeyoncy5@gmail.com">Email me</a>
+                        <a class="btn primary" href="mailto:eddymeyoncy5@gmail.com">
+                            Email me
+                        </a>
+
                         <a class="btn" href="https://www.linkedin.com/in/felix-edinoh-85438331a/" target="_blank"
-                            rel="noopener noreferrer">Connect on LinkedIn</a>
-                        <a class="btn" href="https://github.com/felixbix" target="_blank"
-                            rel="noopener noreferrer">GitHub</a>
-                        <a class="btn" href="https://x.com/Felix_bix" target="_blank" rel="noopener noreferrer">X</a>
+                            rel="noopener noreferrer">
+                            Connect on LinkedIn
+                        </a>
+
+                        <a class="btn" href="https://github.com/felixbix" target="_blank" rel="noopener noreferrer">
+                            GitHub
+                        </a>
+
+                        <a class="btn" href="https://x.com/Felix_bix" target="_blank" rel="noopener noreferrer">
+                            X
+                        </a>
                     </div>
-                    <p class="contact-note">Email: <a href="mailto:eddymeyoncy5@gmail.com">eddymeyoncy5@gmail.com</a> ·
-                        Based in Nigeria · Open to remote opportunities.</p>
+
+                    <p class="contact-note">
+                        Email:
+                        <a href="mailto:eddymeyoncy5@gmail.com">eddymeyoncy5@gmail.com</a>
+                        · Based in Nigeria · Open to remote opportunities.
+                    </p>
                 </div>
             </div>
         </section>
@@ -1483,17 +1813,28 @@
         <div class="footer-main">
             <div>
                 <div class="footer-brand">FELIX<span>.</span></div>
-                <p class="footer-role">Felix Edinoh · AI Automation Builder · Python & Backend APIs</p>
+                <p class="footer-role">
+                    Felix Edinoh · AI Engineer · AI Automation & Backend Developer
+                </p>
             </div>
+
             <nav class="social-links" aria-label="Social links">
                 <a href="https://github.com/felixbix" target="_blank" rel="noopener noreferrer">GitHub</a>
+
                 <a href="https://www.linkedin.com/in/felix-edinoh-85438331a/" target="_blank"
                     rel="noopener noreferrer">LinkedIn</a>
+
                 <a href="https://x.com/Felix_bix" target="_blank" rel="noopener noreferrer">X</a>
             </nav>
         </div>
-        <div class="footer-bottom"><span>© <span id="year"></span> Felix Edinoh. All rights reserved.</span><span>Built
-                around reliable systems.</span></div>
+
+        <div class="footer-bottom">
+            <span>
+                © <span id="year"></span> Felix Edinoh. All rights reserved.
+            </span>
+
+            <span>Built around reliable systems.</span>
+        </div>
     </footer>
 
     <script>
@@ -1501,8 +1842,10 @@
 
         // Progressive enhancement: content remains visible if JavaScript is unavailable.
         const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
         if (!prefersReducedMotion && "IntersectionObserver" in window) {
             document.documentElement.classList.add("motion-ready");
+
             const revealObserver = new IntersectionObserver((entries, observer) => {
                 entries.forEach((entry) => {
                     if (entry.isIntersecting) {
@@ -1510,9 +1853,14 @@
                         observer.unobserve(entry.target);
                     }
                 });
-            }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+            }, {
+                threshold: 0.12,
+                rootMargin: "0px 0px -35px 0px"
+            });
 
-            document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
+            document.querySelectorAll(".reveal").forEach((element) => {
+                revealObserver.observe(element);
+            });
         }
     </script>
 </body>
