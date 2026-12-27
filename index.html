@@ -712,6 +712,133 @@
 
         /* CENDARA API VISUAL */
 
+
+        /* AI INVOICE EXTRACTOR DIAGRAM */
+
+        .api-project-visual {
+            display: grid;
+            place-items: center;
+            padding: 16px;
+            background:
+                radial-gradient(ellipse at 15% 15%,
+                    rgba(141, 168, 255, .16),
+                    transparent 55%),
+                linear-gradient(135deg, #0d172b, #111f35);
+        }
+
+        .api-project-visual::after {
+            display: none;
+        }
+
+        .api-screen {
+            width: min(100%, 440px);
+            padding: 12px;
+            border: 1px solid rgba(141, 168, 255, .25);
+            border-radius: 12px;
+            background: linear-gradient(145deg,
+                    #17243c,
+                    #0b1325);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, .3);
+        }
+
+        .api-screen-top {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            margin-bottom: 11px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--line);
+            color: var(--text);
+            font-size: .8rem;
+            font-weight: 800;
+            letter-spacing: .04em;
+        }
+
+        .api-dot {
+            width: 8px;
+            height: 8px;
+            flex: 0 0 8px;
+            border-radius: 50%;
+            background: var(--accent2);
+            box-shadow: 0 0 10px rgba(126, 224, 195, .6);
+        }
+
+        .api-endpoint {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-height: 36px;
+            margin-top: 7px;
+            padding: 7px 9px;
+            border: 1px solid rgba(255, 255, 255, .09);
+            border-radius: 7px;
+            background: rgba(255, 255, 255, .035);
+            color: #cbd5eb;
+        }
+
+        .api-endpoint b {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 58px;
+            padding: 4px 6px;
+            border-radius: 5px;
+            font-size: .62rem;
+            font-weight: 850;
+            letter-spacing: .06em;
+        }
+
+        .api-endpoint code {
+            color: #dce5fa;
+            font-size: .76rem;
+            font-family: Consolas, "Courier New", monospace;
+        }
+
+        .api-endpoint .post {
+            background: rgba(126, 224, 195, .13);
+            color: #7ee0c3;
+            border: 1px solid rgba(126, 224, 195, .25);
+        }
+
+        .api-endpoint .get {
+            background: rgba(141, 168, 255, .13);
+            color: #a9bcff;
+            border: 1px solid rgba(141, 168, 255, .25);
+        }
+
+        .api-endpoint .patch {
+            background: rgba(255, 195, 112, .13);
+            color: #ffc370;
+            border: 1px solid rgba(255, 195, 112, .25);
+        }
+
+        .api-endpoint .delete {
+            background: rgba(255, 125, 145, .13);
+            color: #ff8fa1;
+            border: 1px solid rgba(255, 125, 145, .25);
+        }
+
+        @media (max-width: 640px) {
+            .api-project-visual {
+                padding: 10px;
+            }
+
+            .api-screen {
+                padding: 9px;
+            }
+
+            .api-endpoint {
+                min-height: 33px;
+                margin-top: 5px;
+                padding: 5px 7px;
+            }
+
+            .api-endpoint code {
+                font-size: .7rem;
+            }
+        }
+
+
         .cendara-api-visual {
             background: #fff;
         }
@@ -1886,11 +2013,7 @@
                                     <span>VIDEO DEMO</span>
                                 </div>
 
-                                <video
-                                    controls
-                                    preload="metadata"
-                                    playsinline
-                                    poster="./task-board-preview.png"
+                                <video controls preload="metadata" playsinline poster="./task-board-preview.png"
                                     aria-label="Task Board application demonstration">
 
                                     <source
@@ -1901,17 +2024,15 @@
 
                                 </video>
 
-                                <a
-                                    class="project-demo-link"
+                                <a class="project-demo-link"
                                     href="https://github.com/felixbix/task-board/blob/main/docs/videos/task-board-demo.mp4"
-                                    target="_blank"
-                                    rel="noopener noreferrer">
+                                    target="_blank" rel="noopener noreferrer">
                                     Watch the Task Board demo on GitHub
                                 </a>
 
                             </div>
 
-<div class="chips">
+                            <div class="chips">
                                 <span class="chip">React</span>
                                 <span class="chip">Node.js</span>
                                 <span class="chip">Express</span>
