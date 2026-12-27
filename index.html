@@ -2,22 +2,24 @@
 <html lang="en">
 
 <head>
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0b1020">
     <meta name="author" content="Felix Edinoh">
     <meta name="description"
-        content="Felix Edinoh is an AI Engineer focused on AI automation, Python backend development, FastAPI, REST APIs, PostgreSQL, Docker, and practical AI integrations.">
+        content="Felix Edinoh builds AI-powered workflow systems and backend applications with Python, FastAPI, JavaScript, React, PostgreSQL, Docker, n8n and Gemini.">
 
     <meta property="og:title" content="Felix Edinoh | AI Engineer & Backend Developer">
     <meta property="og:description"
-        content="Explore AI automation workflows, Python REST APIs, and database-backed applications built with FastAPI, PostgreSQL, Docker, n8n, and Gemini.">
+        content="Explore AI automation systems, Python REST APIs, full-stack applications and practical software engineering projects.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://felixbix.github.io/">
+
+    <link rel="canonical" href="https://felixbix.github.io/">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
     <title>Felix Edinoh | AI Engineer & Backend Developer</title>
 
@@ -42,7 +44,7 @@
 
         html {
             scroll-behavior: smooth;
-            scroll-padding-top: 24px;
+            scroll-padding-top: 25px;
         }
 
         body {
@@ -53,7 +55,8 @@
                 radial-gradient(ellipse at 0% 46%, rgba(61, 185, 157, .085), transparent 34%),
                 var(--bg);
             color: var(--text);
-            font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font: 16px/1.65 Inter, ui-sans-serif, system-ui,
+                -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
         }
 
         body::before {
@@ -79,26 +82,29 @@
             color: var(--accent2);
         }
 
-        a:focus-visible {
+        a:focus-visible,
+        button:focus-visible,
+        video:focus-visible {
             outline: 3px solid var(--accent2);
             outline-offset: 4px;
             border-radius: 5px;
         }
 
         img {
+            display: block;
             max-width: 100%;
         }
 
         .wrap {
             width: min(var(--max), calc(100% - 40px));
-            margin: auto;
+            margin-inline: auto;
         }
 
         .skip-link {
             position: absolute;
-            left: 12px;
             top: -60px;
-            z-index: 50;
+            left: 12px;
+            z-index: 100;
             padding: 10px 14px;
             border-radius: 8px;
             background: var(--accent2);
@@ -110,6 +116,8 @@
             top: 12px;
         }
 
+        /* NAVIGATION */
+
         .nav {
             display: flex;
             align-items: center;
@@ -120,9 +128,9 @@
         }
 
         .brand {
+            font-size: 1.03rem;
             font-weight: 850;
             letter-spacing: .05em;
-            font-size: 1.03rem;
         }
 
         .brand span,
@@ -132,27 +140,60 @@
 
         .nav-links {
             display: flex;
-            gap: 25px;
-            color: var(--muted);
-            font-size: .92rem;
+            gap: 22px;
             flex-wrap: wrap;
+            color: var(--muted);
+            font-size: .9rem;
         }
 
         .nav-links a {
             transition: color .2s ease;
         }
 
-        .hero {
-            position: relative;
-            padding: 96px 0 82px;
-            display: grid;
-            grid-template-columns: 1.35fr .85fr;
-            gap: 55px;
-            align-items: center;
+        /* BUTTONS */
+
+        .actions {
+            display: flex;
+            gap: 13px;
+            flex-wrap: wrap;
+            margin-top: 28px;
         }
 
-        .hero-copy {
-            animation: rise-in .75s var(--ease) both;
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 46px;
+            padding: 11px 18px;
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            font-weight: 750;
+            transition: transform .2s ease, background .2s ease,
+                border-color .2s ease, box-shadow .2s ease;
+        }
+
+        .btn.primary {
+            background: var(--accent);
+            color: #081022;
+            border-color: var(--accent);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            border-color: rgba(126, 224, 195, .55);
+        }
+
+        .btn.primary:hover {
+            background: #a2b7ff;
+            color: #081022;
+            box-shadow: 0 8px 26px rgba(141, 168, 255, .18);
+        }
+
+        /* SHARED SECTION STYLES */
+
+        section {
+            padding: 68px 0;
+            border-top: 1px solid var(--line);
         }
 
         .eyebrow {
@@ -176,12 +217,49 @@
             animation: dot-pulse 3.2s ease-out infinite;
         }
 
+        .section-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 22px;
+            margin-bottom: 28px;
+        }
+
+        h2.section-title {
+            margin: 6px 0 0;
+            font-size: clamp(1.8rem, 4vw, 2.6rem);
+            line-height: 1.12;
+            letter-spacing: -.04em;
+        }
+
+        .section-intro {
+            max-width: 560px;
+            margin: 0;
+            color: var(--muted);
+        }
+
+        /* HERO */
+
+        .hero {
+            position: relative;
+            display: grid;
+            grid-template-columns: 1.35fr .85fr;
+            gap: 55px;
+            align-items: center;
+            padding: 96px 0 82px;
+            border-top: 0;
+        }
+
+        .hero-copy {
+            animation: rise-in .75s var(--ease) both;
+        }
+
         h1 {
+            max-width: 800px;
+            margin: 18px 0 24px;
             font-size: clamp(2.8rem, 7vw, 5.25rem);
             line-height: 1.02;
             letter-spacing: -.055em;
-            margin: 18px 0 24px;
-            max-width: 800px;
         }
 
         h1 span {
@@ -189,10 +267,10 @@
         }
 
         .lead {
-            color: var(--muted);
-            font-size: 1.12rem;
             max-width: 680px;
             margin: 0;
+            color: var(--muted);
+            font-size: 1.12rem;
         }
 
         .offer {
@@ -217,85 +295,51 @@
             padding: 7px 11px;
             border: 1px solid var(--line);
             border-radius: 99px;
+            background: rgba(255, 255, 255, .035);
             color: #cbd5eb;
             font-size: .83rem;
-            background: rgba(255, 255, 255, .035);
-            transition: border-color .2s ease, background .2s ease, transform .2s ease;
+            transition: .2s ease;
         }
 
         .offer-item:hover {
+            transform: translateY(-2px);
             border-color: rgba(126, 224, 195, .45);
             background: rgba(126, 224, 195, .06);
-            transform: translateY(-2px);
         }
 
-        .actions {
-            display: flex;
-            gap: 13px;
-            flex-wrap: wrap;
-            margin-top: 30px;
-        }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 46px;
-            padding: 11px 18px;
-            border-radius: 9px;
-            font-weight: 750;
-            border: 1px solid var(--line);
-            transition: transform .2s ease, border-color .2s ease, background .2s ease, box-shadow .2s ease;
-        }
-
-        .btn.primary {
-            background: var(--accent);
-            color: #081022;
-            border-color: var(--accent);
-        }
-
-        .btn:hover {
-            transform: translateY(-2px);
-            border-color: rgba(126, 224, 195, .55);
-        }
-
-        .btn.primary:hover {
-            background: #a2b7ff;
-            color: #081022;
-            box-shadow: 0 8px 26px rgba(141, 168, 255, .18);
-        }
+        /* PROFILE CARD */
 
         .profile-card {
             padding: 25px;
             border: 1px solid var(--line);
             border-radius: 18px;
-            background: linear-gradient(145deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .025));
+            background: linear-gradient(145deg,
+                    rgba(255, 255, 255, .07), rgba(255, 255, 255, .025));
             box-shadow: 0 22px 70px rgba(0, 0, 0, .22);
             animation: rise-in .85s .12s var(--ease) both;
         }
 
         .profile-mark {
-            width: 58px;
-            height: 58px;
             display: grid;
             place-items: center;
-            border-radius: 15px;
-            color: #081022;
-            font-weight: 900;
-            font-size: 1.2rem;
-            background: linear-gradient(135deg, var(--accent), var(--accent2));
+            width: 58px;
+            height: 58px;
             margin-bottom: 20px;
-            box-shadow: 0 9px 28px rgba(126, 224, 195, .13);
+            border-radius: 15px;
+            background: linear-gradient(135deg, var(--accent), var(--accent2));
+            color: #081022;
+            font-size: 1.2rem;
+            font-weight: 900;
         }
 
         .profile-card h2 {
-            font-size: 1.08rem;
             margin: 0 0 8px;
+            font-size: 1.08rem;
         }
 
         .profile-card>p {
-            color: var(--muted);
             margin: 0;
+            color: var(--muted);
             font-size: .94rem;
         }
 
@@ -307,10 +351,10 @@
         }
 
         .stat {
-            background: rgba(255, 255, 255, .045);
+            min-width: 0;
             padding: 13px;
             border-radius: 10px;
-            min-width: 0;
+            background: rgba(255, 255, 255, .045);
         }
 
         .stat strong {
@@ -319,10 +363,12 @@
         }
 
         .stat small {
-            color: var(--muted);
             display: block;
+            color: var(--muted);
             line-height: 1.4;
         }
+
+        /* WORKFLOW VISUAL */
 
         .flow-preview {
             margin-top: 18px;
@@ -347,15 +393,13 @@
         .flow-caption strong {
             color: #cbd5eb;
             font-size: .7rem;
-            letter-spacing: .04em;
-            font-weight: 700;
         }
 
         .flow-steps {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            gap: 8px;
             position: relative;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
         }
 
         .flow-step {
@@ -367,8 +411,8 @@
             min-width: 0;
             padding: 9px 8px;
             border: 1px solid rgba(255, 255, 255, .09);
-            background: #111a2d;
             border-radius: 8px;
+            background: #111a2d;
             color: #d8e1f7;
             font-size: .74rem;
         }
@@ -380,18 +424,20 @@
             height: 19px;
             flex: 0 0 19px;
             border-radius: 6px;
-            color: #071022;
             background: linear-gradient(135deg, var(--accent), var(--accent2));
+            color: #071022;
             font-size: .62rem;
         }
 
         .flow-line {
             position: absolute;
+            top: 50%;
             left: 13%;
             right: 13%;
-            top: 50%;
             height: 1px;
-            background: linear-gradient(90deg, rgba(141, 168, 255, .2), rgba(126, 224, 195, .65), rgba(141, 168, 255, .2));
+            background: linear-gradient(90deg,
+                    rgba(141, 168, 255, .2), rgba(126, 224, 195, .65),
+                    rgba(141, 168, 255, .2));
         }
 
         .flow-line::after {
@@ -413,31 +459,7 @@
             font-size: .72rem;
         }
 
-        section {
-            padding: 68px 0;
-            border-top: 1px solid var(--line);
-        }
-
-        .section-head {
-            display: flex;
-            justify-content: space-between;
-            align-items: end;
-            gap: 22px;
-            margin-bottom: 28px;
-        }
-
-        h2.section-title {
-            font-size: clamp(1.8rem, 4vw, 2.6rem);
-            letter-spacing: -.04em;
-            margin: 6px 0 0;
-            line-height: 1.12;
-        }
-
-        .section-intro {
-            color: var(--muted);
-            max-width: 560px;
-            margin: 0;
-        }
+        /* ABOUT */
 
         .about-grid {
             display: grid;
@@ -453,30 +475,7 @@
             margin-top: 0;
         }
 
-        .chips {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 9px;
-            margin-top: 18px;
-        }
-
-        .chip {
-            display: inline-flex;
-            align-items: center;
-            padding: 7px 11px;
-            border: 1px solid var(--line);
-            border-radius: 99px;
-            color: #cbd5eb;
-            font-size: .82rem;
-            background: rgba(255, 255, 255, .025);
-            transition: border-color .2s ease, background .2s ease, color .2s ease;
-        }
-
-        a.chip:hover {
-            border-color: rgba(126, 224, 195, .45);
-            background: rgba(126, 224, 195, .06);
-            color: var(--accent2);
-        }
+        /* SKILLS */
 
         .skill-grid {
             display: grid;
@@ -488,7 +487,8 @@
             padding: 22px;
             border: 1px solid var(--line);
             border-radius: 14px;
-            background: linear-gradient(145deg, rgba(255, 255, 255, .045), rgba(255, 255, 255, .018));
+            background: linear-gradient(145deg,
+                    rgba(255, 255, 255, .045), rgba(255, 255, 255, .018));
         }
 
         .skill-card h3 {
@@ -512,89 +512,211 @@
             font-size: .84rem;
         }
 
-        .api-project-visual {
+        /* CHIPS */
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin-top: 18px;
+        }
+
+        .chip {
+            display: inline-flex;
+            align-items: center;
+            padding: 7px 11px;
+            border: 1px solid var(--line);
+            border-radius: 99px;
+            background: rgba(255, 255, 255, .025);
+            color: #cbd5eb;
+            font-size: .82rem;
+            transition: .2s ease;
+        }
+
+        a.chip:hover {
+            border-color: rgba(126, 224, 195, .45);
+            background: rgba(126, 224, 195, .06);
+            color: var(--accent2);
+        }
+
+        /* SERVICES */
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .service {
+            position: relative;
+            padding: 23px;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            background: linear-gradient(145deg,
+                    rgba(255, 255, 255, .045), rgba(255, 255, 255, .018));
+            transition: transform .22s ease, border-color .22s ease;
+        }
+
+        .service:hover {
+            transform: translateY(-4px);
+            border-color: rgba(126, 224, 195, .38);
+        }
+
+        .service-icon {
             display: grid;
             place-items: center;
-            padding: 18px;
-            background:
-                radial-gradient(ellipse at 20% 0%, rgba(141, 168, 255, .22), transparent 55%),
-                linear-gradient(145deg, #101a30, #0b1020);
+            width: 42px;
+            height: 42px;
+            margin-bottom: 18px;
+            border: 1px solid rgba(141, 168, 255, .22);
+            border-radius: 11px;
+            background: rgba(141, 168, 255, .07);
+            color: var(--accent2);
+            font-size: 1.1rem;
         }
 
-        .api-screen {
+        .service h3 {
+            margin: 0 0 8px;
+            font-size: 1.08rem;
+        }
+
+        .service p {
+            margin: 0;
+            color: var(--muted);
+            font-size: .91rem;
+        }
+
+        /* PROJECT CARDS */
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+            align-items: stretch;
+        }
+
+        .project {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            overflow: hidden;
+            padding-bottom: 22px;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            background: var(--panel);
+            transition: transform .24s var(--ease),
+                border-color .24s ease, box-shadow .24s ease;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+            border-color: rgba(141, 168, 255, .42);
+            box-shadow: 0 18px 46px rgba(0, 0, 0, .22);
+        }
+
+        .project-visual {
             position: relative;
-            z-index: 1;
-            width: min(100%, 390px);
-            padding: 14px;
-            border: 1px solid rgba(255, 255, 255, .14);
-            border-radius: 12px;
-            background: rgba(8, 14, 28, .88);
-            box-shadow: 0 16px 38px rgba(0, 0, 0, .3);
-        }
-
-        .api-screen-top {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            padding-bottom: 11px;
-            margin-bottom: 10px;
+            overflow: hidden;
+            aspect-ratio: 16/9;
+            margin: 0;
             border-bottom: 1px solid var(--line);
-            color: #aab7d1;
-            font-size: .7rem;
-            letter-spacing: .04em;
+            background: var(--panel-soft);
         }
 
-        .api-dot {
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            background: var(--accent2);
-            box-shadow: 0 0 10px rgba(126, 224, 195, .65);
+        .project-visual::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg,
+                    rgba(8, 16, 34, .02), rgba(8, 16, 34, .22));
+            pointer-events: none;
         }
 
-        .api-endpoint {
+        .project-visual img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            background: var(--panel-soft);
+            transition: transform .5s var(--ease), filter .4s ease;
+        }
+
+        .project:hover .project-visual img {
+            transform: scale(1.045);
+            filter: saturate(1.05);
+        }
+
+        .project-body {
             display: flex;
+            flex: 1;
+            flex-direction: column;
+            padding: 20px 22px 0;
+        }
+
+        .project-top {
+            display: flex;
+            justify-content: space-between;
             align-items: center;
             gap: 10px;
-            padding: 8px 9px;
-            margin: 6px 0;
-            border: 1px solid rgba(255, 255, 255, .07);
-            border-radius: 7px;
-            background: rgba(255, 255, 255, .035);
         }
 
-        .api-endpoint b {
-            min-width: 49px;
-            padding: 3px 5px;
-            border-radius: 4px;
-            color: #081022;
-            text-align: center;
-            font-size: .62rem;
-            letter-spacing: .04em;
+        .project-code {
+            color: var(--accent2);
+            font-size: .72rem;
+            font-weight: 850;
+            letter-spacing: .13em;
+            white-space: nowrap;
         }
 
-        .api-endpoint .get {
-            background: #7ee0c3;
+        .status {
+            padding: 4px 8px;
+            border: 1px solid var(--line);
+            border-radius: 99px;
+            color: #b9c8e6;
+            font-size: .69rem;
+            white-space: nowrap;
         }
 
-        .api-endpoint .post {
-            background: #8da8ff;
+        .project h3 {
+            margin: 18px 0 8px;
+            font-size: 1.42rem;
+            letter-spacing: -.03em;
         }
 
-        .api-endpoint .patch {
-            background: #f2c879;
+        .project p {
+            margin: 0 0 16px;
+            color: var(--muted);
+            font-size: .91rem;
         }
 
-        .api-endpoint .delete {
-            background: #ef9c9c;
+        .project .chips {
+            margin-top: auto;
         }
 
-        /* Real CENDARA API Swagger screenshot */
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            width: fit-content;
+            margin-top: 18px;
+            color: var(--accent);
+            font-size: .88rem;
+            font-weight: 750;
+            transition: gap .2s ease, color .2s ease;
+        }
+
+        .project-link:hover {
+            gap: 11px;
+            color: var(--accent2);
+        }
+
+        /* CENDARA API VISUAL */
+
         .cendara-api-visual {
             background: #fff;
         }
 
-        .cendara-api-visual>a {
+        .cendara-api-visual a {
             display: block;
             width: 100%;
             height: 100%;
@@ -615,170 +737,59 @@
             filter: none;
         }
 
-        .service-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 16px;
-        }
+        /* CENDARA API VIDEO PLAYER */
 
-        .service {
-            position: relative;
-            padding: 23px;
-            border: 1px solid var(--line);
-            border-radius: 14px;
-            background: linear-gradient(145deg, rgba(255, 255, 255, .045), rgba(255, 255, 255, .018));
-            transition: transform .22s ease, border-color .22s ease, background .22s ease;
-        }
-
-        .service:hover {
-            transform: translateY(-4px);
-            border-color: rgba(126, 224, 195, .38);
-            background: linear-gradient(145deg, rgba(126, 224, 195, .07), rgba(255, 255, 255, .02));
-        }
-
-        .service-icon {
-            display: grid;
-            place-items: center;
-            width: 42px;
-            height: 42px;
-            border: 1px solid rgba(141, 168, 255, .22);
-            border-radius: 11px;
-            color: var(--accent2);
-            background: rgba(141, 168, 255, .07);
-            font-size: 1.1rem;
-            margin-bottom: 18px;
-        }
-
-        .service h3 {
-            margin: 0 0 8px;
-            font-size: 1.08rem;
-        }
-
-        .service p {
-            margin: 0;
-            color: var(--muted);
-            font-size: .91rem;
-        }
-
-        .project-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 18px;
-            align-items: stretch;
-        }
-
-        .project {
-            padding: 0 0 22px;
-            background: var(--panel);
-            border: 1px solid var(--line);
-            border-radius: var(--radius);
-            display: flex;
-            flex-direction: column;
-            min-width: 0;
-            overflow: hidden;
-            transition: transform .24s var(--ease), border-color .24s ease, box-shadow .24s ease;
-        }
-
-        .project:hover {
-            transform: translateY(-5px);
-            border-color: rgba(141, 168, 255, .42);
-            box-shadow: 0 18px 46px rgba(0, 0, 0, .22);
-        }
-
-        .project-visual {
-            margin: 0;
-            position: relative;
-            aspect-ratio: 16/9;
-            overflow: hidden;
-            background: var(--panel-soft);
-            border-bottom: 1px solid var(--line);
-        }
-
-        .project-visual::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(180deg, rgba(8, 16, 34, .02), rgba(8, 16, 34, .22));
-            pointer-events: none;
-        }
-
-        .project-visual img {
-            display: block;
+        .project-demo {
             width: 100%;
-            height: 100%;
-            object-fit: cover;
-            background: var(--panel-soft);
-            transition: transform .5s var(--ease), filter .4s ease;
+            margin: 18px 0;
+            padding: 14px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: rgba(5, 10, 23, .45);
         }
 
-        .project:hover .project-visual img {
-            transform: scale(1.045);
-            filter: saturate(1.05);
-        }
-
-        .project-body {
-            padding: 20px 22px 0;
-            display: flex;
-            flex-direction: column;
-            flex: 1;
-        }
-
-        .project-top {
+        .project-demo-heading {
             display: flex;
             justify-content: space-between;
             align-items: center;
             gap: 10px;
+            margin-bottom: 12px;
+            color: var(--text);
+            font-size: .78rem;
+            font-weight: 800;
+            letter-spacing: .08em;
         }
 
-        .project-code {
+        .project-demo-heading span:last-child {
             color: var(--accent2);
-            font-size: .72rem;
-            font-weight: 850;
-            letter-spacing: .13em;
+            font-size: .75rem;
             white-space: nowrap;
         }
 
-        .status {
-            font-size: .69rem;
-            color: #b9c8e6;
+        .project-demo video {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16/9;
+            object-fit: contain;
             border: 1px solid var(--line);
-            border-radius: 99px;
-            padding: 4px 8px;
-            white-space: nowrap;
+            border-radius: 8px;
+            background: #050a17;
         }
 
-        .project h3 {
-            font-size: 1.42rem;
-            margin: 18px 0 8px;
-            letter-spacing: -.03em;
-        }
-
-        .project p {
-            color: var(--muted);
-            font-size: .91rem;
-            margin: 0 0 16px;
-        }
-
-        .project .chips {
-            margin-top: auto;
-        }
-
-        .project-link {
+        .project-demo-link {
             display: inline-flex;
-            align-items: center;
-            gap: 7px;
-            margin-top: 18px;
+            margin-top: 12px;
             color: var(--accent);
-            font-weight: 750;
-            font-size: .88rem;
-            width: fit-content;
-            transition: gap .2s ease, color .2s ease;
+            font-size: .82rem;
+            font-weight: 700;
         }
 
-        .project-link:hover {
+        .project-demo-link:hover {
             color: var(--accent2);
-            gap: 11px;
         }
+
+        /* ENGINEERING APPROACH */
 
         .principles {
             display: grid;
@@ -794,8 +805,8 @@
         }
 
         .principle:hover {
-            background: rgba(255, 255, 255, .055);
             transform: translateY(-3px);
+            background: rgba(255, 255, 255, .055);
         }
 
         .principle h3 {
@@ -809,37 +820,41 @@
             font-size: .91rem;
         }
 
+        /* CONTACT */
+
         .contact {
             position: relative;
             overflow: hidden;
             padding: 36px;
             border: 1px solid var(--line);
             border-radius: 18px;
-            background: linear-gradient(120deg, rgba(141, 168, 255, .12), rgba(126, 224, 195, .07));
+            background: linear-gradient(120deg,
+                    rgba(141, 168, 255, .12), rgba(126, 224, 195, .07));
         }
 
         .contact::after {
             content: "";
             position: absolute;
+            top: -150px;
+            right: -110px;
             width: 260px;
             height: 260px;
-            right: -110px;
-            top: -150px;
             border: 1px solid rgba(141, 168, 255, .16);
             border-radius: 50%;
-            box-shadow: 0 0 0 28px rgba(141, 168, 255, .025), 0 0 0 58px rgba(126, 224, 195, .018);
+            box-shadow: 0 0 0 28px rgba(141, 168, 255, .025),
+                0 0 0 58px rgba(126, 224, 195, .018);
             pointer-events: none;
         }
 
         .contact h2 {
+            margin: 0 0 10px;
             font-size: clamp(1.65rem, 4vw, 2rem);
             line-height: 1.15;
-            margin: 0 0 10px;
         }
 
         .contact p {
-            color: var(--muted);
             max-width: 690px;
+            color: var(--muted);
         }
 
         .contact .actions {
@@ -848,10 +863,12 @@
         }
 
         .contact-note {
+            margin-top: 15px;
             color: var(--muted);
             font-size: .84rem;
-            margin-top: 15px;
         }
+
+        /* FOOTER */
 
         footer {
             padding: 30px 0 38px;
@@ -876,8 +893,6 @@
         .footer-role {
             margin: 4px 0 0;
             color: var(--muted);
-            font-weight: 400;
-            letter-spacing: 0;
             font-size: .82rem;
         }
 
@@ -895,8 +910,8 @@
         }
 
         .social-links a:hover {
-            color: var(--accent2);
             transform: translateY(-2px);
+            color: var(--accent2);
         }
 
         .footer-bottom {
@@ -909,6 +924,8 @@
             color: #8793aa;
             font-size: .78rem;
         }
+
+        /* ANIMATIONS */
 
         .reveal {
             opacity: 1;
@@ -924,16 +941,6 @@
         .motion-ready .reveal.is-visible {
             opacity: 1;
             transform: translateY(0);
-        }
-
-        .motion-ready .service:nth-child(2),
-        .motion-ready .project:nth-child(2) {
-            transition-delay: .08s;
-        }
-
-        .motion-ready .service:nth-child(3),
-        .motion-ready .project:nth-child(3) {
-            transition-delay: .16s;
         }
 
         @keyframes rise-in {
@@ -992,7 +999,9 @@
             }
         }
 
-        @media (max-width:900px) {
+        /* TABLET */
+
+        @media (max-width: 900px) {
             .hero {
                 grid-template-columns: 1fr;
                 padding-top: 76px;
@@ -1003,16 +1012,8 @@
                 max-width: 600px;
             }
 
-            .project-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
-
-            .service-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-
             .skill-grid {
-                grid-template-columns: 1fr 1fr;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
             }
 
             .principles {
@@ -1020,20 +1021,22 @@
             }
         }
 
-        @media (max-width:640px) {
+        /* MOBILE */
+
+        @media (max-width: 640px) {
             .wrap {
                 width: min(100% - 30px, var(--max));
             }
 
             .nav {
                 align-items: flex-start;
-                gap: 15px;
                 flex-direction: column;
+                gap: 15px;
             }
 
             .nav-links {
                 gap: 12px 18px;
-                font-size: .9rem;
+                font-size: .88rem;
             }
 
             .hero {
@@ -1042,6 +1045,10 @@
 
             h1 {
                 font-size: clamp(2.65rem, 13vw, 4rem);
+            }
+
+            .lead {
+                font-size: 1rem;
             }
 
             section {
@@ -1065,6 +1072,10 @@
 
             .project-body {
                 padding: 18px 19px 0;
+            }
+
+            .project-demo {
+                padding: 10px;
             }
 
             .contact {
@@ -1115,10 +1126,12 @@
 </head>
 
 <body>
+
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="wrap">
         <nav class="nav" aria-label="Main navigation">
+
             <a class="brand" href="#home">FELIX<span>.</span></a>
 
             <div class="nav-links">
@@ -1129,29 +1142,40 @@
                 <a href="#approach">Engineering Approach</a>
                 <a href="#contact">Contact</a>
             </div>
+
         </nav>
     </header>
 
     <main id="main">
-        <section class="hero wrap" id="home" style="border-top:0">
+
+        <!-- HERO -->
+
+        <section class="hero wrap" id="home">
+
             <div class="hero-copy">
+
                 <div class="eyebrow">
                     <span class="eyebrow-dot" aria-hidden="true"></span>
                     AI Engineer · AI Automation & Backend Developer
                 </div>
 
-                <h1>Turning complex work into <span>reliable systems.</span></h1>
+                <h1>
+                    Turning complex work into
+                    <span>reliable systems.</span>
+                </h1>
 
                 <p class="lead">
-                    I build AI-powered workflow systems and backend applications that connect AI models,
-                    APIs, databases, and business tools. My focus is reliable data processing, request
-                    validation, practical integrations, and systems that solve real operational problems.
+                    I build AI-powered workflow systems and backend applications
+                    that connect AI models, APIs, databases, and business tools.
+                    My focus is reliable data processing, request validation,
+                    practical integrations, and systems that solve real
+                    operational problems.
                 </p>
 
                 <div class="offer">
                     <span class="offer-label">What I build</span>
 
-                    <div class="offer-items" aria-label="Automation services">
+                    <div class="offer-items">
                         <span class="offer-item">AI workflow systems</span>
                         <span class="offer-item">Python REST APIs</span>
                         <span class="offer-item">Database-backed applications</span>
@@ -1163,19 +1187,23 @@
                     <a class="btn primary" href="#projects">Explore my work</a>
                     <a class="btn" href="#contact">Discuss a project</a>
                 </div>
+
             </div>
 
             <aside class="profile-card" aria-label="Professional summary">
+
                 <div class="profile-mark" aria-hidden="true">FE</div>
 
                 <h2>Felix Edinoh</h2>
 
                 <p>
-                    AI Engineer focused on practical AI integrations, workflow automation,
-                    Python APIs, and database-backed applications.
+                    AI Engineer focused on practical AI integrations,
+                    workflow automation, Python APIs, and database-backed
+                    applications.
                 </p>
 
                 <div class="mini-stats">
+
                     <div class="stat">
                         <strong>06</strong>
                         <small>Featured projects</small>
@@ -1185,9 +1213,11 @@
                         <strong>Python + FastAPI</strong>
                         <small>Backend project stack</small>
                     </div>
+
                 </div>
 
-                <div class="flow-preview" aria-label="Illustration of a simple automation flow">
+                <div class="flow-preview">
+
                     <div class="flow-caption">
                         <span>Workflow thinking</span>
                         <strong>Illustrative flow</strong>
@@ -1203,46 +1233,65 @@
                     <p class="flow-note">
                         A simple view of how I approach business automation.
                     </p>
+
                 </div>
+
             </aside>
+
         </section>
 
+        <!-- ABOUT -->
+
         <section id="about">
+
             <div class="wrap reveal">
+
                 <div class="section-head">
                     <div>
                         <div class="eyebrow">A little about me</div>
-                        <h2 class="section-title">Engineering mindset. AI & backend focus.</h2>
+                        <h2 class="section-title">
+                            Engineering mindset. AI & backend focus.
+                        </h2>
                     </div>
                 </div>
 
                 <div class="about-grid">
+
                     <div class="about-copy">
+
                         <p>
-                            I’m Felix, a Chemical Engineering graduate focused on building AI-powered
-                            workflows, backend APIs, and database-backed applications. I enjoy breaking
-                            complex processes into clear steps, connecting APIs and data sources, and
-                            designing systems that handle failures and data carefully.
+                            I’m Felix, a Chemical Engineering graduate focused
+                            on building AI-powered workflows, backend APIs, and
+                            database-backed applications. I enjoy breaking
+                            complex processes into clear steps, connecting APIs
+                            and data sources, and designing systems that handle
+                            failures and data carefully.
                         </p>
 
                         <p>
-                            Through independent portfolio projects, I have worked with n8n, Python,
-                            FastAPI, JavaScript, React, Node.js, Express, REST APIs, PostgreSQL/Neon,
-                            Docker, and Gemini. My work includes AI-powered lead processing, standalone
-                            REST APIs, and a Dockerized full-stack Task Board application with a React
-                            frontend, Express API, and PostgreSQL persistence. I have implemented
-                            request validation, database operations, duplicate-processing prevention,
+                            Through independent portfolio projects, I have
+                            worked with n8n, Python, FastAPI, JavaScript, React,
+                            Node.js, Express, REST APIs, PostgreSQL/Neon, Docker,
+                            and Gemini. My work includes AI-powered lead
+                            processing, standalone REST APIs, and a Dockerized
+                            full-stack Task Board application with a React
+                            frontend, Express API, and PostgreSQL persistence.
+                            I have implemented request validation, database
+                            operations, duplicate-processing prevention,
                             automated tests, and workflow error handling.
                         </p>
 
                         <p>
-                            I continue to deepen my engineering skills through practical work in
-                            backend development, API design, software testing, data analysis,
-                            and responsible AI application development.
+                            I continue to deepen my engineering skills through
+                            practical work in backend development, API design,
+                            software testing, data analysis, and responsible
+                            AI application development.
                         </p>
+
                     </div>
 
                     <div>
+
                         <h3>Technologies used in my projects</h3>
 
                         <div class="chips">
@@ -1268,30 +1317,45 @@
                             <span class="chip">Jest</span>
                             <span class="chip">Supertest</span>
                         </div>
+
                     </div>
+
                 </div>
+
             </div>
+
         </section>
 
+        <!-- SKILLS -->
+
         <section id="skills">
+
             <div class="wrap">
+
                 <div class="section-head reveal">
+
                     <div>
                         <div class="eyebrow">Technology stack</div>
                         <h2 class="section-title">Technologies I work with.</h2>
                     </div>
 
                     <p class="section-intro">
-                        A practical view of the technologies I have applied in portfolio projects,
-                        alongside areas I am actively developing.
+                        A practical view of the technologies I have applied
+                        in portfolio projects, alongside areas I am actively
+                        developing.
                     </p>
+
                 </div>
 
                 <div class="skill-grid">
+
                     <article class="skill-card reveal">
+
                         <h3>Automation & AI integrations</h3>
+
                         <p>
-                            Connecting AI models, messaging services, and business workflows.
+                            Connecting AI models, messaging services, and
+                            business workflows.
                         </p>
 
                         <div class="chips">
@@ -1301,13 +1365,16 @@
                             <span class="chip">Telegram</span>
                             <span class="chip">Gmail</span>
                         </div>
+
                     </article>
 
                     <article class="skill-card reveal">
+
                         <h3>Application development & backend</h3>
+
                         <p>
-                            Building frontend interfaces, API endpoints, validating requests,
-                            and backend services.
+                            Building frontend interfaces, API endpoints,
+                            validating requests, and backend services.
                         </p>
 
                         <div class="chips">
@@ -1324,13 +1391,16 @@
                             <span class="chip">pytest</span>
                             <span class="chip">Jest</span>
                         </div>
+
                     </article>
 
                     <article class="skill-card reveal">
+
                         <h3>Databases, containers & delivery</h3>
+
                         <p>
-                            Managing persistent data, containerized services, and automated
-                            project delivery.
+                            Managing persistent data, containerized services,
+                            and automated project delivery.
                         </p>
 
                         <div class="chips">
@@ -1346,39 +1416,55 @@
                             <span class="chip">GitHub Actions</span>
                             <span class="chip">GHCR</span>
                         </div>
+
                     </article>
+
                 </div>
 
                 <p class="skill-note">
                     <strong>Current learning focus:</strong>
-                    Python OOP, data analysis with Pandas and NumPy, API authentication,
-                    cloud deployment, and machine-learning fundamentals.
+                    Python OOP, data analysis with Pandas and NumPy,
+                    API authentication, cloud deployment, and
+                    machine-learning fundamentals.
                 </p>
+
             </div>
+
         </section>
 
+        <!-- SERVICES -->
+
         <section id="services">
+
             <div class="wrap">
+
                 <div class="section-head reveal">
+
                     <div>
                         <div class="eyebrow">What I build</div>
-                        <h2 class="section-title">Practical systems from workflow to API.</h2>
+                        <h2 class="section-title">
+                            Practical systems from workflow to API.
+                        </h2>
                     </div>
 
                     <p class="section-intro">
-                        I work across workflow automation, AI integrations, and backend APIs,
-                        with an emphasis on clear requirements, validated data, and dependable
+                        I work across workflow automation, AI integrations,
+                        and backend APIs, with an emphasis on clear
+                        requirements, validated data, and dependable
                         system behavior.
                     </p>
+
                 </div>
 
                 <div class="service-grid">
+
                     <article class="service reveal">
                         <div class="service-icon" aria-hidden="true">↗</div>
                         <h3>Lead intake & qualification</h3>
                         <p>
-                            Capture enquiries, validate key details, apply business rules,
-                            and route promising leads to the right person.
+                            Capture enquiries, validate key details, apply
+                            business rules, and route promising leads to
+                            the right person.
                         </p>
                     </article>
 
@@ -1386,8 +1472,9 @@
                         <div class="service-icon" aria-hidden="true">✳</div>
                         <h3>AI-assisted assistants</h3>
                         <p>
-                            Build Telegram-based assistants that handle structured requests,
-                            answer supported questions, and escalate when human input is needed.
+                            Build Telegram-based assistants that handle
+                            structured requests, answer supported questions,
+                            and escalate when human input is needed.
                         </p>
                     </article>
 
@@ -1395,8 +1482,9 @@
                         <div class="service-icon" aria-hidden="true">⤢</div>
                         <h3>API & workflow integration</h3>
                         <p>
-                            Connect forms, databases, APIs, and business tools so information
-                            moves between systems with validation and useful error handling.
+                            Connect forms, databases, APIs, and business tools
+                            so information moves between systems with
+                            validation and useful error handling.
                         </p>
                     </article>
 
@@ -1404,40 +1492,53 @@
                         <div class="service-icon" aria-hidden="true">⌘</div>
                         <h3>Backend APIs & data systems</h3>
                         <p>
-                            Build REST API foundations with Python and FastAPI, validate
-                            incoming data, and persist records in PostgreSQL databases.
+                            Build REST API foundations with Python and FastAPI,
+                            validate incoming data, and persist records in
+                            PostgreSQL databases.
                         </p>
                     </article>
+
                 </div>
+
             </div>
+
         </section>
 
+        <!-- PROJECTS -->
+
         <section id="projects">
+
             <div class="wrap">
+
                 <div class="section-head reveal">
+
                     <div>
                         <div class="eyebrow">Selected work</div>
                         <h2 class="section-title">Engineering projects</h2>
                     </div>
 
                     <p class="section-intro">
-                        Independent portfolio projects demonstrating workflow automation,
-                        backend development, database integration, and software testing.
-                        Each project includes notes on its current scope and limitations.
+                        Independent portfolio projects demonstrating
+                        workflow automation, backend development, database
+                        integration, and software testing. Each project
+                        includes notes on its current scope and limitations.
                     </p>
+
                 </div>
 
                 <div class="project-grid">
 
                     <!-- PROJECT 01: ATLAS -->
+
                     <article class="project reveal">
+
                         <figure class="project-visual">
                             <img src="https://images.pexels.com/photos/31782030/pexels-photo-31782030.jpeg?cs=srgb&amp;dl=pexels-eons-31782030.jpg&amp;fm=jpg"
-                                alt="City streets and modern buildings in Accra, Ghana" width="4032" height="3024"
-                                loading="lazy" decoding="async">
+                                alt="City streets and modern buildings in Accra, Ghana" loading="lazy" decoding="async">
                         </figure>
 
                         <div class="project-body">
+
                             <div class="project-top">
                                 <span class="project-code">PROJECT 01</span>
                                 <span class="status">Prototype</span>
@@ -1446,9 +1547,11 @@
                             <h3>ATLAS</h3>
 
                             <p>
-                                A travel-planning prototype that turns natural-language requests
-                                into structured trip requirements and itinerary drafts, while
-                                preserving trip context. It does not make travel bookings.
+                                A travel-planning prototype that turns
+                                natural-language requests into structured
+                                trip requirements and itinerary drafts,
+                                while preserving trip context. It does not
+                                make travel bookings.
                             </p>
 
                             <div class="chips">
@@ -1461,20 +1564,24 @@
                             <a class="project-link"
                                 href="https://github.com/felixbix/ai-automation-portfolio/blob/main/projects/atlas/README.md"
                                 target="_blank" rel="noopener noreferrer">
-                                Read ATLAS case study <span aria-hidden="true">↗</span>
+                                Read ATLAS case study ↗
                             </a>
+
                         </div>
+
                     </article>
 
                     <!-- PROJECT 02: VELORA -->
+
                     <article class="project reveal">
+
                         <figure class="project-visual">
                             <img src="https://images.pexels.com/photos/8312027/pexels-photo-8312027.jpeg?cs=srgb&amp;dl=pexels-jdgromov-8312027.jpg&amp;fm=jpg"
-                                alt="Contemporary interior with refined furnishings" width="6000" height="4000"
-                                loading="lazy" decoding="async">
+                                alt="Contemporary interior with refined furnishings" loading="lazy" decoding="async">
                         </figure>
 
                         <div class="project-body">
+
                             <div class="project-top">
                                 <span class="project-code">PROJECT 02</span>
                                 <span class="status">Prototype</span>
@@ -1483,10 +1590,12 @@
                             <h3>VELORA</h3>
 
                             <p>
-                                A hotel guest-operations prototype for a fictional Dubai property.
-                                PostgreSQL holds room and rate facts while n8n coordinates guest
-                                conversations. It provides availability and estimated-price
-                                information; it does not create reservations or take payments.
+                                A hotel guest-operations prototype for a
+                                fictional Dubai property. PostgreSQL holds
+                                room and rate facts while n8n coordinates
+                                guest conversations. It provides availability
+                                and estimated-price information; it does
+                                not create reservations or take payments.
                             </p>
 
                             <div class="chips">
@@ -1499,20 +1608,25 @@
                             <a class="project-link"
                                 href="https://github.com/felixbix/ai-automation-portfolio/blob/main/projects/velora/README.md"
                                 target="_blank" rel="noopener noreferrer">
-                                Read VELORA case study <span aria-hidden="true">↗</span>
+                                Read VELORA case study ↗
                             </a>
+
                         </div>
+
                     </article>
 
                     <!-- PROJECT 03: CENDARA AUTOMATION -->
+
                     <article class="project reveal">
+
                         <figure class="project-visual">
                             <img src="https://images.pexels.com/photos/30689114/pexels-photo-30689114.jpeg?cs=srgb&amp;dl=pexels-ninthgrid-2149521550-30689114.jpg&amp;fm=jpg"
-                                alt="Business professionals collaborating around a laptop" width="3408" height="2272"
-                                loading="lazy" decoding="async">
+                                alt="Business professionals collaborating around a laptop" loading="lazy"
+                                decoding="async">
                         </figure>
 
                         <div class="project-body">
+
                             <div class="project-top">
                                 <span class="project-code">PROJECT 03</span>
                                 <span class="status">Working demo</span>
@@ -1521,32 +1635,41 @@
                             <h3>CENDARA</h3>
 
                             <p>
-                                A configurable lead-intelligence demo for service businesses.
-                                It validates Telegram events, prevents duplicate processing,
-                                extracts enquiry details, applies organization-configured
-                                qualification rules, and routes urgent alerts with retry monitoring.
+                                A configurable lead-intelligence demo for
+                                service businesses. It validates Telegram
+                                events, prevents duplicate processing,
+                                extracts enquiry details, applies
+                                organization-configured qualification rules,
+                                and routes urgent alerts with retry monitoring.
                             </p>
 
                             <div class="chips">
                                 <span class="chip">n8n</span>
                                 <span class="chip">PostgreSQL</span>
                                 <span class="chip">JavaScript</span>
+                                <span class="chip">Gemini</span>
                                 <span class="chip">Reliability</span>
                             </div>
 
                             <a class="project-link"
                                 href="https://github.com/felixbix/ai-automation-portfolio/blob/main/projects/cendara/README.md"
                                 target="_blank" rel="noopener noreferrer">
-                                Read CENDARA case study <span aria-hidden="true">↗</span>
+                                Read CENDARA case study ↗
                             </a>
+
                         </div>
+
                     </article>
 
                     <!-- PROJECT 04: AI INVOICE EXTRACTOR -->
+
                     <article class="project reveal">
+
                         <figure class="project-visual api-project-visual"
                             aria-label="Illustration of AI invoice document processing">
+
                             <div class="api-screen">
+
                                 <div class="api-screen-top">
                                     <span class="api-dot" aria-hidden="true"></span>
                                     <span>AI Invoice Data Extractor</span>
@@ -1571,10 +1694,13 @@
                                     <b class="delete">CHECK</b>
                                     <code>Review output</code>
                                 </div>
+
                             </div>
+
                         </figure>
 
                         <div class="project-body">
+
                             <div class="project-top">
                                 <span class="project-code">PROJECT 04</span>
                                 <span class="status">Capstone project</span>
@@ -1583,10 +1709,12 @@
                             <h3>AI Invoice Data Extractor</h3>
 
                             <p>
-                                An AI-assisted invoice-processing workflow built as a capstone
-                                project. It extracts relevant information from invoice documents
-                                and structures the results for downstream processing, with a focus
-                                on reducing repetitive manual data entry.
+                                An AI-assisted invoice-processing workflow
+                                built as a capstone project. It extracts
+                                relevant information from invoice documents
+                                and structures the results for downstream
+                                processing, with a focus on reducing
+                                repetitive manual data entry.
                             </p>
 
                             <div class="chips">
@@ -1596,25 +1724,34 @@
                                 <span class="chip">n8n</span>
                             </div>
 
-                            <span class="project-link" aria-label="Project case study details available on request">
+                            <span class="project-link">
                                 Project details available on request
                             </span>
+
                         </div>
+
                     </article>
 
                     <!-- PROJECT 05: CENDARA LEADS REST API -->
+
                     <article class="project reveal">
+
                         <figure class="project-visual cendara-api-visual"
                             aria-label="CENDARA Leads REST API Swagger UI screenshot">
+
                             <a href="./assets/cendara-api/cendara-api-swagger.png" target="_blank"
                                 rel="noopener noreferrer">
+
                                 <img src="./assets/cendara-api/cendara-api-swagger.png"
                                     alt="CENDARA Leads REST API Swagger UI showing documented API endpoints"
                                     loading="lazy" decoding="async">
+
                             </a>
+
                         </figure>
 
                         <div class="project-body">
+
                             <div class="project-top">
                                 <span class="project-code">PROJECT 05</span>
                                 <span class="status">Local demo · CI passing</span>
@@ -1623,15 +1760,53 @@
                             <h3>CENDARA Leads REST API</h3>
 
                             <p>
-                                A standalone Python REST API for creating, retrieving, updating,
-                                and deleting leads. Built with FastAPI, SQLModel, and Neon
-                                PostgreSQL, with request validation, offset/limit pagination,
-                                and persistent database storage. Includes 14 automated tests
-                                and a passing GitHub Actions CI workflow. Tested locally through
-                                Swagger UI; not yet deployed.
+                                A standalone Python REST API for creating,
+                                retrieving, updating, and deleting leads.
+                                Built with FastAPI, SQLModel, and Neon
+                                PostgreSQL, with request validation,
+                                offset/limit pagination, and persistent
+                                database storage. Includes 14 automated
+                                tests and a GitHub Actions CI workflow.
+                                Tested locally through Swagger UI;
+                                not yet deployed.
                             </p>
 
+                            <!-- VIDEO DEMONSTRATION -->
+
+                            <div class="project-demo">
+
+                                <div class="project-demo-heading">
+                                    <span>API WALKTHROUGH</span>
+                                    <span>1:13 MIN</span>
+                                </div>
+
+                                <video controls preload="metadata" playsinline
+                                    poster="./assets/cendara-api/cendara-api-swagger.png"
+                                    aria-label="CENDARA Leads REST API video demonstration">
+
+                                    <source
+                                        src="https://raw.githubusercontent.com/felixbix/cendara-leads-api/main/docs/videos/cendara-leads-api-demo.mp4"
+                                        type="video/mp4">
+
+                                    Your browser does not support HTML video.
+
+                                    <a
+                                        href="https://github.com/felixbix/cendara-leads-api/blob/main/docs/videos/cendara-leads-api-demo.mp4">
+                                        Watch the CENDARA API video on GitHub.
+                                    </a>
+
+                                </video>
+
+                                <a class="project-demo-link"
+                                    href="https://github.com/felixbix/cendara-leads-api/blob/main/docs/videos/cendara-leads-api-demo.mp4"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Open video on GitHub ↗
+                                </a>
+
+                            </div>
+
                             <div class="chips">
+
                                 <span class="chip">Python</span>
                                 <span class="chip">FastAPI</span>
                                 <span class="chip">PostgreSQL</span>
@@ -1652,22 +1827,27 @@
                                     rel="noopener noreferrer">
                                     Validation evidence
                                 </a>
+
                             </div>
 
                             <a class="project-link" href="https://github.com/felixbix/cendara-leads-api" target="_blank"
                                 rel="noopener noreferrer">
-                                View REST API on GitHub <span aria-hidden="true">↗</span>
+                                View REST API on GitHub ↗
                             </a>
 
                             <a class="project-link" href="https://github.com/felixbix/cendara-leads-api/actions"
                                 target="_blank" rel="noopener noreferrer">
-                                View passing CI workflows <span aria-hidden="true">↗</span>
+                                View GitHub Actions CI workflows ↗
                             </a>
+
                         </div>
+
                     </article>
 
                     <!-- PROJECT 06: TASK BOARD -->
+
                     <article class="project reveal">
+
                         <figure class="project-visual">
                             <img src="./task-board-preview.png"
                                 alt="Task Board React application showing the task management dashboard" loading="lazy"
@@ -1675,6 +1855,7 @@
                         </figure>
 
                         <div class="project-body">
+
                             <div class="project-top">
                                 <span class="project-code">PROJECT 06</span>
                                 <span class="status">Working demo</span>
@@ -1683,13 +1864,17 @@
                             <h3>Task Board</h3>
 
                             <p>
-                                A full-stack task-management application built with React, Node.js,
-                                Express, and PostgreSQL. It supports task creation, retrieval,
-                                updates, completion, and deletion. Docker Compose runs the local
-                                frontend, API, and database. GitHub Actions runs API integration
-                                tests and builds and publishes versioned API and frontend images
-                                to GHCR. The frontend has been tested against a Neon PostgreSQL-backed
-                                API; public deployment is not yet verified.
+                                A full-stack task-management application
+                                built with React, Node.js, Express, and
+                                PostgreSQL. It supports task creation,
+                                retrieval, updates, completion, and deletion.
+                                Docker Compose runs the local frontend, API,
+                                and database. GitHub Actions runs API
+                                integration tests and builds and publishes
+                                versioned API and frontend images to GHCR.
+                                The frontend has been tested against a Neon
+                                PostgreSQL-backed API; public deployment
+                                is not yet verified.
                             </p>
 
                             <div class="chips">
@@ -1705,82 +1890,106 @@
 
                             <a class="project-link" href="https://github.com/felixbix/task-board" target="_blank"
                                 rel="noopener noreferrer">
-                                View project on GitHub <span aria-hidden="true">↗</span>
+                                View project on GitHub ↗
                             </a>
 
                             <a class="project-link" href="https://github.com/felixbix/task-board/actions"
                                 target="_blank" rel="noopener noreferrer">
-                                View CI workflows <span aria-hidden="true">↗</span>
+                                View CI workflows ↗
                             </a>
 
                             <a class="project-link" href="https://github.com/users/felixbix/packages?tab=packages"
                                 target="_blank" rel="noopener noreferrer">
-                                View Docker packages <span aria-hidden="true">↗</span>
+                                View Docker packages ↗
                             </a>
 
                             <a class="project-link" href="./task-board-interaction.png" target="_blank"
                                 rel="noopener noreferrer">
-                                View task interaction screenshot <span aria-hidden="true">↗</span>
+                                View task interaction screenshot ↗
                             </a>
+
                         </div>
+
                     </article>
 
                 </div>
+
             </div>
+
         </section>
 
+        <!-- ENGINEERING APPROACH -->
+
         <section id="approach">
+
             <div class="wrap">
+
                 <div class="section-head reveal">
                     <div>
                         <div class="eyebrow">How I work</div>
-                        <h2 class="section-title">Beyond making a workflow run.</h2>
+                        <h2 class="section-title">
+                            Beyond making a workflow run.
+                        </h2>
                     </div>
                 </div>
 
                 <div class="principles">
+
                     <article class="principle reveal">
                         <h3>Understand the process</h3>
                         <p>
-                            Start with the real business problem, users, constraints,
-                            data requirements, and expected outcome.
+                            Start with the real business problem, users,
+                            constraints, data requirements, and
+                            expected outcome.
                         </p>
                     </article>
 
                     <article class="principle reveal">
                         <h3>Design for reliability</h3>
                         <p>
-                            Use request validation, database-backed persistence,
-                            duplicate-event safeguards, and clear failure responses
-                            where appropriate.
+                            Use request validation, database-backed
+                            persistence, duplicate-event safeguards,
+                            and clear failure responses where appropriate.
                         </p>
                     </article>
 
                     <article class="principle reveal">
                         <h3>Test and communicate</h3>
                         <p>
-                            Verify API behavior, check database persistence, document
-                            decisions, and state prototype limitations clearly.
+                            Verify API behavior, check database persistence,
+                            document decisions, and state prototype
+                            limitations clearly.
                         </p>
                     </article>
+
                 </div>
+
             </div>
+
         </section>
 
+        <!-- CONTACT -->
+
         <section id="contact">
+
             <div class="wrap reveal">
+
                 <div class="contact">
+
                     <div class="eyebrow">Let’s connect</div>
 
                     <h2>Have a process worth improving?</h2>
 
                     <p>
-                        I’m open to remote opportunities in AI automation, AI implementation,
-                        and junior backend or software engineering. I’m interested in practical
-                        teams building useful AI-powered products and reliable business systems.
+                        I’m open to remote opportunities in AI automation,
+                        AI implementation, and junior backend or software
+                        engineering. I’m interested in practical teams
+                        building useful AI-powered products and reliable
+                        business systems.
                     </p>
 
                     <div class="actions">
+
                         <a class="btn primary" href="mailto:eddymeyoncy5@gmail.com">
                             Email me
                         </a>
@@ -1797,72 +2006,109 @@
                         <a class="btn" href="https://x.com/Felix_bix" target="_blank" rel="noopener noreferrer">
                             X
                         </a>
+
                     </div>
 
                     <p class="contact-note">
                         Email:
-                        <a href="mailto:eddymeyoncy5@gmail.com">eddymeyoncy5@gmail.com</a>
+                        <a href="mailto:eddymeyoncy5@gmail.com">
+                            eddymeyoncy5@gmail.com
+                        </a>
                         · Based in Nigeria · Open to remote opportunities.
                     </p>
+
                 </div>
+
             </div>
+
         </section>
+
     </main>
 
+    <!-- FOOTER -->
+
     <footer class="wrap">
+
         <div class="footer-main">
+
             <div>
                 <div class="footer-brand">FELIX<span>.</span></div>
+
                 <p class="footer-role">
                     Felix Edinoh · AI Engineer · AI Automation & Backend Developer
                 </p>
             </div>
 
             <nav class="social-links" aria-label="Social links">
-                <a href="https://github.com/felixbix" target="_blank" rel="noopener noreferrer">GitHub</a>
 
-                <a href="https://www.linkedin.com/in/felix-edinoh-85438331a/" target="_blank"
-                    rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/felixbix" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
 
-                <a href="https://x.com/Felix_bix" target="_blank" rel="noopener noreferrer">X</a>
+                <a href="https://www.linkedin.com/in/felix-edinoh-85438331a/" target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+
+                <a href="https://x.com/Felix_bix" target="_blank" rel="noopener noreferrer">
+                    X
+                </a>
+
             </nav>
+
         </div>
 
         <div class="footer-bottom">
+
             <span>
                 © <span id="year"></span> Felix Edinoh. All rights reserved.
             </span>
 
             <span>Built around reliable systems.</span>
+
         </div>
+
     </footer>
 
+    <!-- JAVASCRIPT -->
+
     <script>
-        document.getElementById("year").textContent = new Date().getFullYear();
+        // Automatically update the copyright year.
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
 
-        // Progressive enhancement: content remains visible if JavaScript is unavailable.
-        const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        // Respect the visitor's motion preferences.
+        const prefersReducedMotion =
+            window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-        if (!prefersReducedMotion && "IntersectionObserver" in window) {
+        // Progressive reveal animation.
+        // Page content remains visible if JavaScript or the observer is unavailable.
+        if (
+            !prefersReducedMotion &&
+            "IntersectionObserver" in window
+        ) {
             document.documentElement.classList.add("motion-ready");
 
-            const revealObserver = new IntersectionObserver((entries, observer) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add("is-visible");
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, {
-                threshold: 0.12,
-                rootMargin: "0px 0px -35px 0px"
-            });
+            const revealObserver = new IntersectionObserver(
+                (entries, observer) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("is-visible");
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                },
+                {
+                    threshold: 0.12,
+                    rootMargin: "0px 0px -35px 0px"
+                }
+            );
 
             document.querySelectorAll(".reveal").forEach((element) => {
                 revealObserver.observe(element);
             });
         }
     </script>
+
 </body>
 
 </html>
